@@ -1,0 +1,28 @@
+idx,name,crop,crop_name,condition,pv_folder,pd_folder
+0,apple_scab,apple,apple,scab,Apple___Apple_scab,Apple Scab Leaf
+1,apple_cedar_apple_rust,apple,apple,cedar apple rust,Apple___Cedar_apple_rust,Apple rust leaf
+2,apple_healthy,apple,apple,healthy,Apple___healthy,Apple leaf
+3,bell_pepper_bacterial_spot,bell_pepper,bell pepper,bacterial spot,"Pepper,_bell___Bacterial_spot",Bell_pepper leaf spot
+4,bell_pepper_healthy,bell_pepper,bell pepper,healthy,"Pepper,_bell___healthy",Bell_pepper leaf
+5,blueberry_healthy,blueberry,blueberry,healthy,Blueberry___healthy,Blueberry leaf
+6,cherry_healthy,cherry,cherry,healthy,Cherry_(including_sour)___healthy,Cherry leaf
+7,corn_gray_leaf_spot,corn,corn,gray leaf spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn Gray leaf spot
+8,corn_northern_leaf_blight,corn,corn,northern leaf blight,Corn_(maize)___Northern_Leaf_Blight,Corn leaf blight
+9,corn_common_rust,corn,corn,common rust,Corn_(maize)___Common_rust_,Corn rust leaf
+10,grape_black_rot,grape,grape,black rot,Grape___Black_rot,grape leaf black rot
+11,grape_healthy,grape,grape,healthy,Grape___healthy,grape leaf
+12,peach_healthy,peach,peach,healthy,Peach___healthy,Peach leaf
+13,potato_early_blight,potato,potato,early blight,Potato___Early_blight,Potato leaf early blight
+14,potato_late_blight,potato,potato,late blight,Potato___Late_blight,Potato leaf late blight
+15,raspberry_healthy,raspberry,raspberry,healthy,Raspberry___healthy,Raspberry leaf
+16,soybean_healthy,soybean,soybean,healthy,Soybean___healthy,Soyabean leaf
+17,squash_powdery_mildew,squash,squash,powdery mildew,Squash___Powdery_mildew,Squash Powdery mildew leaf
+18,strawberry_healthy,strawberry,strawberry,healthy,Strawberry___healthy,Strawberry leaf
+19,tomato_bacterial_spot,tomato,tomato,bacterial spot,Tomato___Bacterial_spot,Tomato leaf bacterial spot
+20,tomato_early_blight,tomato,tomato,early blight,Tomato___Early_blight,Tomato Early blight leaf
+21,tomato_late_blight,tomato,tomato,late blight,Tomato___Late_blight,Tomato leaf late blight
+22,tomato_leaf_mold,tomato,tomato,leaf mold,Tomato___Leaf_Mold,Tomato mold leaf
+23,tomato_septoria_leaf_spot,tomato,tomato,Septoria leaf spot,Tomato___Septoria_leaf_spot,Tomato Septoria leaf spot
+24,tomato_mosaic_virus,tomato,tomato,mosaic virus,Tomato___Tomato_mosaic_virus,Tomato leaf mosaic virus
+25,tomato_yellow_leaf_curl_virus,tomato,tomato,yellow leaf curl virus,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato leaf yellow virus
+26,tomato_healthy,tomato,tomato,healthy,Tomato___healthy,Tomato leaf
