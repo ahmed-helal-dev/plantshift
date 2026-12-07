@@ -1,0 +1,8 @@
+# Large or derived files: never commit them (datasets are downloaded by a script).
+data/
+artifacts/
+__pycache__/
+*.pt
+*.onnx
+.ipynb_checkpoints/
+# outputs/ (tables and figures) and splits/ ARE committed.

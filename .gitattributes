@@ -1,0 +1,5 @@
+# Keep LF line endings so the frozen file lists hash the same on every machine.
+*.txt text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+*.sh text eol=lf
