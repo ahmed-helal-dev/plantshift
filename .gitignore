@@ -5,4 +5,7 @@ __pycache__/
 *.pt
 *.onnx
 .ipynb_checkpoints/
+outputs/spot_check/
+.DS_Store
+.venv/
 # outputs/ (tables and figures) and splits/ ARE committed.

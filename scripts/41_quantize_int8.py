@@ -1,4 +1,4 @@
-"""Lab 15b - Static INT8 quantization with ONNX Runtime (owner: AA).
+"""Static INT8 quantization with ONNX Runtime.
 
 Static quantization needs the range of every activation, so it runs the FP32 model on
 calibration images first. Those come from the PlantVillage VALIDATION split, never from

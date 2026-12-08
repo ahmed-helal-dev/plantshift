@@ -1,0 +1,30 @@
+| idx | class | pv | pv_segmented | pd_train | pd_test | pd_total |
+|---|---|---|---|---|---|---|
+| 0 | apple_scab | 630 | 630 | 83 | 10 | 93 |
+| 1 | apple_cedar_apple_rust | 275 | 275 | 79 | 10 | 89 |
+| 2 | apple_healthy | 1645 | 1645 | 82 | 9 | 91 |
+| 3 | bell_pepper_bacterial_spot | 997 | 997 | 62 | 9 | 71 |
+| 4 | bell_pepper_healthy | 1478 | 1478 | 53 | 8 | 61 |
+| 5 | blueberry_healthy | 1502 | 1502 | 106 | 11 | 117 |
+| 6 | cherry_healthy | 854 | 854 | 47 | 10 | 57 |
+| 7 | corn_gray_leaf_spot | 513 | 513 | 64 | 4 | 68 |
+| 8 | corn_northern_leaf_blight | 985 | 985 | 180 | 12 | 192 |
+| 9 | corn_common_rust | 1192 | 1192 | 106 | 10 | 116 |
+| 10 | grape_black_rot | 1180 | 1180 | 56 | 8 | 64 |
+| 11 | grape_healthy | 423 | 423 | 57 | 12 | 69 |
+| 12 | peach_healthy | 360 | 360 | 103 | 9 | 112 |
+| 13 | potato_early_blight | 1000 | 1000 | 109 | 8 | 117 |
+| 14 | potato_late_blight | 1000 | 1000 | 97 | 8 | 105 |
+| 15 | raspberry_healthy | 371 | 371 | 112 | 7 | 119 |
+| 16 | soybean_healthy | 5090 | 5090 | 57 | 8 | 65 |
+| 17 | squash_powdery_mildew | 1835 | 1835 | 124 | 6 | 130 |
+| 18 | strawberry_healthy | 456 | 456 | 88 | 8 | 96 |
+| 19 | tomato_bacterial_spot | 2127 | 2127 | 101 | 9 | 110 |
+| 20 | tomato_early_blight | 1000 | 1000 | 79 | 9 | 88 |
+| 21 | tomato_late_blight | 1909 | 1909 | 101 | 10 | 111 |
+| 22 | tomato_leaf_mold | 952 | 952 | 85 | 6 | 91 |
+| 23 | tomato_septoria_leaf_spot | 1771 | 1771 | 140 | 11 | 151 |
+| 24 | tomato_mosaic_virus | 373 | 373 | 44 | 10 | 54 |
+| 25 | tomato_yellow_leaf_curl_virus | 5357 | 5357 | 70 | 6 | 76 |
+| 26 | tomato_healthy | 1591 | 1591 | 55 | 8 | 63 |
+|  | TOTAL | 36866 | 36866 | 2340 | 236 | 2576 |

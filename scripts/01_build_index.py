@@ -1,4 +1,4 @@
-"""Lab 1 - Build the image index of the 27 shared classes (owner: AH).
+"""Build the image index of the 27 shared classes.
 
 Reads configs/class_map.csv, lists the PlantVillage colour images (with their
 segmented copy, used for background replacement) and the PlantDoc images (its
@@ -8,6 +8,7 @@ artifacts/index/pv_all.csv, artifacts/index/pd_all.csv, outputs/tables/class_cou
 """
 import argparse
 import sys
+from collections import defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -33,9 +34,17 @@ def main():
         if not folder.is_dir():
             problems.append(f"missing PlantVillage folder: {folder}")
         pv_imgs = list_images(folder) if folder.is_dir() else []
+        # Match on the photo tag after "___": the colour files of corn common rust have no
+        # "<id>___" prefix ("RS_Rust 1563.JPG"), but their segmented copies do.
+        tags = defaultdict(list)
+        for s in list_images(pv_seg / c["pv_folder"]):
+            tags[s.stem.removesuffix("_final_masked").split("___", 1)[-1]].append(s)
         n_seg = 0
         for p in pv_imgs:
             seg = pv_seg / c["pv_folder"] / f"{p.stem}_final_masked.jpg"
+            same_tag = tags.get(p.stem, [])
+            if not seg.exists() and len(same_tag) == 1:
+                seg = same_tag[0]
             n_seg += seg.exists()
             pv_rows.append({"path": p.relative_to(root).as_posix(), "label": label,
                             "seg_path": seg.relative_to(root).as_posix() if seg.exists() else ""})

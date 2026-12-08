@@ -1,0 +1,102 @@
+path,label,orig_split,reason,matched,distance
+plantdoc/train/Apple Scab Leaf/applescab.jpg,0,train,duplicate_in_plantdoc,plantdoc/train/Apple Scab Leaf/Apple-Scab1.jpg,0
+plantdoc/train/Bell_pepper leaf spot/Septoria-leaf-spot.jpg,3,train,duplicate_label_conflict,plantdoc/train/Bell_pepper leaf spot/Septoria-leaf-spot.jpg,0
+plantdoc/train/Tomato Septoria leaf spot/tomato-blight-treatment-blight.jpg,23,train,duplicate_label_conflict,plantdoc/train/Bell_pepper leaf spot/Septoria-leaf-spot.jpg,2
+plantdoc/train/Bell_pepper leaf spot/peppers_bacterial_spot_zoom.jpg,3,train,duplicate_in_plantdoc,plantdoc/train/Bell_pepper leaf spot/green-pepper-plant-diseases-bacterial-spot-on-pepper-plant-green-pepper-plant-diseases-photos.jpg,0
+plantdoc/train/Bell_pepper leaf spot/image_original.jpeg?1472603886.jpg,3,train,duplicate_in_plantdoc,plantdoc/train/Bell_pepper leaf spot/image_1500x1500%253E.jpeg?1467983528.jpg,0
+plantdoc/train/Bell_pepper leaf spot/image_original.jpeg?1472603885.jpg,3,train,duplicate_in_plantdoc,plantdoc/train/Bell_pepper leaf spot/image_1500x1500%253E.jpeg?1472603885.jpg,0
+plantdoc/train/Blueberry leaf/blueberry-leaves-normal-above-and-iron-deficient-below-bgahf8.jpg,5,train,duplicate_in_plantdoc,plantdoc/test/Blueberry leaf/blueberry-leaves-normal-above-and-iron-deficient-below-bgahf8.jpg,0
+plantdoc/train/Cherry leaf/i-have-a-cherry-tree-5252.jpg,6,train,duplicate_in_plantdoc,plantdoc/train/Cherry leaf/Cherry-Fruit-and-Leaves-tp1263.jpg,0
+plantdoc/test/Corn leaf blight/2015070295153021.jpg,8,test,duplicate_label_conflict,plantdoc/test/Corn leaf blight/2015070295153021.jpg,0
+plantdoc/train/Corn Gray leaf spot/2015070295153021.jpg,7,train,duplicate_label_conflict,plantdoc/test/Corn leaf blight/2015070295153021.jpg,0
+plantdoc/test/Corn leaf blight/corn-gray-leaf-spot-f4.jpg,8,test,duplicate_label_conflict,plantdoc/test/Corn leaf blight/corn-gray-leaf-spot-f4.jpg,0
+plantdoc/train/Corn Gray leaf spot/corn-gray-leaf-spot-f4.jpg,7,train,duplicate_label_conflict,plantdoc/test/Corn leaf blight/corn-gray-leaf-spot-f4.jpg,0
+plantdoc/train/Corn Gray leaf spot/gls99-anamosa.jpg,7,train,duplicate_label_conflict,plantdoc/train/Corn Gray leaf spot/gls99-anamosa.jpg,0
+plantdoc/train/Corn leaf blight/gls99-anamosa-400x334.jpg,8,train,duplicate_label_conflict,plantdoc/train/Corn Gray leaf spot/gls99-anamosa.jpg,0
+plantdoc/test/Corn Gray leaf spot/IMG_42231.jpg,7,test,duplicate_label_conflict,plantdoc/test/Corn Gray leaf spot/IMG_42231.jpg,0
+plantdoc/train/Corn leaf blight/IMG_42231.jpg,8,train,duplicate_label_conflict,plantdoc/test/Corn Gray leaf spot/IMG_42231.jpg,0
+plantdoc/train/Corn leaf blight/28430_web.jpg,8,train,duplicate_in_plantdoc,plantdoc/train/Corn leaf blight/28430_rel.jpg,2
+plantdoc/train/Corn leaf blight/corn_gray_leaf_spot.jpg,8,train,duplicate_in_plantdoc,plantdoc/train/Corn leaf blight/Corn-gray-leaf-spot-8-14-15-F1.jpg,4
+plantdoc/train/Corn leaf blight/Northern-corn-leaf-blight-NM-F2.jpg,8,train,duplicate_in_plantdoc,plantdoc/train/Corn leaf blight/Figure-2-.jpg,0
+plantdoc/train/Corn leaf blight/bacterial-corn-300x300.jpg,8,train,duplicate_in_plantdoc,plantdoc/train/Corn leaf blight/bacterial-corn-1.jpg,0
+plantdoc/train/Corn rust leaf/Corn-Common-Rust.jpg,9,train,duplicate_in_plantdoc,plantdoc/train/Corn rust leaf/Corn-Common-Rust-300x225.jpg,0
+plantdoc/train/grape leaf black rot/muscals2.jpg,10,train,duplicate_in_plantdoc,plantdoc/train/grape leaf black rot/image66.jpg,0
+plantdoc/train/Peach leaf/two-peach-leaves-isolated-on-white-picture-id519433636.jpg,12,train,duplicate_in_plantdoc,plantdoc/train/Peach leaf/stock-photo-two-peach-leaves-isolated-on-white-311533217.jpg,4
+plantdoc/test/Potato leaf late blight/1421_0.jpeg?itok=FMtmgePj.jpg,14,test,duplicate_label_conflict,plantdoc/test/Potato leaf late blight/1421_0.jpeg?itok=FMtmgePj.jpg,0
+plantdoc/train/Potato leaf early blight/1421_0.jpeg?itok=FMtmgePj.jpg,13,train,duplicate_label_conflict,plantdoc/test/Potato leaf late blight/1421_0.jpeg?itok=FMtmgePj.jpg,0
+plantdoc/train/Potato leaf early blight/14321627273_58d893c3e2_potato-plant.jpg,13,train,duplicate_label_conflict,plantdoc/train/Potato leaf early blight/14321627273_58d893c3e2_potato-plant.jpg,0
+plantdoc/train/Potato leaf late blight/14321627273_58d893c3e2_b.jpg,14,train,duplicate_label_conflict,plantdoc/train/Potato leaf early blight/14321627273_58d893c3e2_potato-plant.jpg,0
+plantdoc/train/Potato leaf early blight/18028_1.jpg,13,train,duplicate_label_conflict,plantdoc/train/Potato leaf early blight/18028_1.jpg,0
+plantdoc/train/Potato leaf late blight/24064_1.jpg,14,train,duplicate_label_conflict,plantdoc/train/Potato leaf early blight/18028_1.jpg,0
+plantdoc/train/Potato leaf early blight/2OBH_29_Gardening_early_blight.jpg,13,train,duplicate_label_conflict,plantdoc/train/Potato leaf early blight/2OBH_29_Gardening_early_blight.jpg,0
+plantdoc/train/Tomato Early blight leaf/Early_Blight_of_Tomato1687.jpg,20,train,duplicate_label_conflict,plantdoc/train/Potato leaf early blight/2OBH_29_Gardening_early_blight.jpg,2
+plantdoc/train/Potato leaf early blight/36-early-blight-concentric-rings.jpg,13,train,duplicate_label_conflict,plantdoc/train/Potato leaf early blight/36-early-blight-concentric-rings.jpg,0
+plantdoc/train/Tomato Early blight leaf/EBTomato.jpg,20,train,duplicate_label_conflict,plantdoc/train/Potato leaf early blight/36-early-blight-concentric-rings.jpg,0
+plantdoc/train/Tomato Early blight leaf/tomatoblight.jpg,20,train,duplicate_label_conflict,plantdoc/train/Potato leaf early blight/36-early-blight-concentric-rings.jpg,0
+plantdoc/train/Potato leaf early blight/45035_1.jpg,13,train,duplicate_label_conflict,plantdoc/train/Potato leaf early blight/45035_1.jpg,0
+plantdoc/train/Potato leaf late blight/Late+blight+on+potato.jpg,14,train,duplicate_label_conflict,plantdoc/train/Potato leaf early blight/45035_1.jpg,0
+plantdoc/test/Potato leaf late blight/5816740026_d42ef24413_Phytophthora-Infestans.jpg,14,test,duplicate_label_conflict,plantdoc/test/Potato leaf late blight/5816740026_d42ef24413_Phytophthora-Infestans.jpg,0
+plantdoc/train/Potato leaf early blight/5816740026_d42ef24413_Phytophthora-Infestans.jpg,13,train,duplicate_label_conflict,plantdoc/test/Potato leaf late blight/5816740026_d42ef24413_Phytophthora-Infestans.jpg,0
+plantdoc/train/Tomato leaf late blight/tomato-late-blight-foliar-lesions_Scot-Nelson_CC-BY-SA-2.0.jpg,21,train,duplicate_label_conflict,plantdoc/test/Potato leaf late blight/5816740026_d42ef24413_Phytophthora-Infestans.jpg,0
+plantdoc/train/Potato leaf early blight/Blght.jpg,13,train,duplicate_label_conflict,plantdoc/train/Potato leaf early blight/Blght.jpg,0
+plantdoc/train/Tomato leaf late blight/LBleaf2INIA_0.jpg,21,train,duplicate_label_conflict,plantdoc/train/Potato leaf early blight/Blght.jpg,0
+plantdoc/train/Potato leaf early blight/Early-Blight-Leaves-56a348bf3df78cf7727cb35e.jpg,13,train,duplicate_label_conflict,plantdoc/train/Potato leaf early blight/Early-Blight-Leaves-56a348bf3df78cf7727cb35e.jpg,0
+plantdoc/train/Tomato leaf late blight/Pest2369.jpg,21,train,duplicate_label_conflict,plantdoc/train/Potato leaf early blight/Early-Blight-Leaves-56a348bf3df78cf7727cb35e.jpg,0
+plantdoc/train/Potato leaf early blight/IMG_9055.JPG.jpg,13,train,duplicate_label_conflict,plantdoc/train/Potato leaf early blight/IMG_9055.JPG.jpg,0
+plantdoc/train/Tomato Septoria leaf spot/caf212ccf4696675469a0beaa9e57213.jpg,23,train,duplicate_label_conflict,plantdoc/train/Potato leaf early blight/IMG_9055.JPG.jpg,0
+plantdoc/train/Potato leaf early blight/backus-045-potato-blight.jpg,13,train,duplicate_label_conflict,plantdoc/train/Potato leaf early blight/backus-045-potato-blight.jpg,0
+plantdoc/train/Tomato leaf late blight/a7710b5901ba1f8e9759ef7576cd9f09.jpg,21,train,duplicate_label_conflict,plantdoc/train/Potato leaf early blight/backus-045-potato-blight.jpg,2
+plantdoc/train/Potato leaf early blight/early-blight-closeup-NCSU.jpg,13,train,duplicate_label_conflict,plantdoc/train/Potato leaf early blight/early-blight-closeup-NCSU.jpg,0
+plantdoc/train/Tomato Early blight leaf/early-blight-closeup-sm.jpg,20,train,duplicate_label_conflict,plantdoc/train/Potato leaf early blight/early-blight-closeup-NCSU.jpg,0
+plantdoc/test/Potato leaf late blight/irish-blight-symptoms-on-potato-leaves-atmf8b.jpg,14,test,duplicate_label_conflict,plantdoc/test/Potato leaf late blight/irish-blight-symptoms-on-potato-leaves-atmf8b.jpg,0
+plantdoc/train/Potato leaf early blight/irish-blight-symptoms-on-potato-leaves-atmf8b.jpg,13,train,duplicate_label_conflict,plantdoc/test/Potato leaf late blight/irish-blight-symptoms-on-potato-leaves-atmf8b.jpg,0
+plantdoc/test/Potato leaf early blight/backus-056-potato-blight.jpg,13,test,duplicate_label_conflict,plantdoc/test/Potato leaf early blight/backus-056-potato-blight.jpg,0
+plantdoc/train/Potato leaf late blight/backus-056-potato-blight.jpg,14,train,duplicate_label_conflict,plantdoc/test/Potato leaf early blight/backus-056-potato-blight.jpg,0
+plantdoc/test/Potato leaf early blight/earlyblightpotato.jpg,13,test,duplicate_label_conflict,plantdoc/test/Potato leaf early blight/earlyblightpotato.jpg,0
+plantdoc/train/Tomato Early blight leaf/earlyblightpotato.jpg,20,train,duplicate_label_conflict,plantdoc/test/Potato leaf early blight/earlyblightpotato.jpg,0
+plantdoc/train/Potato leaf late blight/IMG_5813-1024x768.jpg,14,train,duplicate_label_conflict,plantdoc/train/Potato leaf late blight/IMG_5813-1024x768.jpg,0
+plantdoc/train/Tomato leaf late blight/IMG_5813.jpg,21,train,duplicate_label_conflict,plantdoc/train/Potato leaf late blight/IMG_5813-1024x768.jpg,0
+plantdoc/train/Potato leaf late blight/Jessore-potato-late-blight-8-2h2fdkl.jpg,14,train,duplicate_label_conflict,plantdoc/train/Potato leaf late blight/Jessore-potato-late-blight-8-2h2fdkl.jpg,0
+plantdoc/train/Tomato leaf late blight/symptoms_of_late_blight_0.jpg,21,train,duplicate_label_conflict,plantdoc/train/Potato leaf late blight/Jessore-potato-late-blight-8-2h2fdkl.jpg,0
+plantdoc/train/Potato leaf late blight/PotatoLateBlight2.jpg,14,train,duplicate_in_plantdoc,plantdoc/train/Potato leaf late blight/LB_potato_leaf_topside.jpg,0
+plantdoc/train/Potato leaf late blight/Symptom_potato_late_blight.jpg,14,train,duplicate_label_conflict,plantdoc/train/Potato leaf late blight/Symptom_potato_late_blight.jpg,0
+plantdoc/train/Tomato Early blight leaf/126689-004-D622CD2F.jpg,20,train,duplicate_label_conflict,plantdoc/train/Potato leaf late blight/Symptom_potato_late_blight.jpg,0
+plantdoc/train/Potato leaf late blight/early_blight.jpg,14,train,duplicate_in_plantdoc,plantdoc/train/Potato leaf late blight/b3a52d4eda0deedc34260c4dee847a5b.jpg,0
+plantdoc/train/Raspberry leaf/Raspberry-Suckers1.jpg,15,train,duplicate_in_plantdoc,plantdoc/train/Raspberry leaf/579a1aa0c6b3fd0354d1a6b57a40ac42--red-raspberry-medicinal-plants.jpg,0
+plantdoc/train/Soyabean leaf/stock-photo-fresh-soy-leaves-isolated-on-white-224197243.jpg,16,train,duplicate_in_plantdoc,plantdoc/train/Soyabean leaf/fresh-soy-leaves-white-46020567.jpg,2
+plantdoc/train/Squash Powdery mildew leaf/Aug+16+2010+051.jpg,17,train,duplicate_in_plantdoc,plantdoc/train/Squash Powdery mildew leaf/6c460a55e7e8607e922d98e1416448d4.jpg,0
+plantdoc/train/Squash Powdery mildew leaf/squash-powdery-mildew.jpg,17,train,duplicate_in_plantdoc,plantdoc/train/Squash Powdery mildew leaf/squash-plant-identification-squash-powdery-mildew-garden-squash-varieties-pictures.jpg,0
+plantdoc/train/Tomato leaf bacterial spot/BCH%20small%20thumbnail%20for%20upload%20%2814%29.jpg,19,train,duplicate_in_plantdoc,plantdoc/train/Tomato leaf bacterial spot/BCH%20medium%20thumbnail%20for%20upload%20%2814%29.jpg,0
+plantdoc/train/Tomato Septoria leaf spot/Sept9-300x225.jpg,23,train,duplicate_label_conflict,plantdoc/train/Tomato Septoria leaf spot/Sept9-300x225.jpg,0
+plantdoc/train/Tomato leaf bacterial spot/FS547-4-big.jpg,19,train,duplicate_label_conflict,plantdoc/train/Tomato Septoria leaf spot/Sept9-300x225.jpg,0
+plantdoc/train/Tomato Septoria leaf spot/Tomato%20bacterial%20spot%20closeup-050S.JPG.jpg,23,train,duplicate_label_conflict,plantdoc/train/Tomato Septoria leaf spot/Tomato%20bacterial%20spot%20closeup-050S.JPG.jpg,0
+plantdoc/train/Tomato leaf bacterial spot/RyBx7MH.jpg,19,train,duplicate_label_conflict,plantdoc/train/Tomato Septoria leaf spot/Tomato%20bacterial%20spot%20closeup-050S.JPG.jpg,0
+plantdoc/train/Tomato leaf bacterial spot/bacterial-canker3x2400-2ia1kgd.jpg,19,train,duplicate_in_plantdoc,plantdoc/test/Tomato leaf bacterial spot/07.17.18-Common_Tomato_Diseases_Canker-258x300.jpg,0
+plantdoc/test/Tomato leaf bacterial spot/tomato_V8.jpg,19,test,duplicate_label_conflict,plantdoc/test/Tomato leaf bacterial spot/tomato_V8.jpg,0
+plantdoc/train/Tomato Septoria leaf spot/tomato_V8.jpg,23,train,duplicate_label_conflict,plantdoc/test/Tomato leaf bacterial spot/tomato_V8.jpg,0
+plantdoc/train/Tomato Early blight leaf/early-blight-pp-labeled_orig.jpg,20,train,duplicate_in_plantdoc,plantdoc/train/Tomato Early blight leaf/3606630.jpg,4
+plantdoc/train/Tomato Early blight leaf/Early-blight.jpg,20,train,duplicate_in_plantdoc,plantdoc/train/Tomato Early blight leaf/Early-bligh_t.jpg,0
+plantdoc/train/Tomato Early blight leaf/MPC105550.jpg.rendition.largest.ss.jpg,20,train,duplicate_label_conflict,plantdoc/train/Tomato Early blight leaf/MPC105550.jpg.rendition.largest.ss.jpg,0
+plantdoc/train/Tomato Septoria leaf spot/MPC105550.jpg.rendition.largest.550.jpg,23,train,duplicate_label_conflict,plantdoc/train/Tomato Early blight leaf/MPC105550.jpg.rendition.largest.ss.jpg,0
+plantdoc/train/Tomato Early blight leaf/b54d0e40027ff5e90e8ba7e1e9abf9bd--garden-guide-garden-ideas.jpg,20,train,duplicate_label_conflict,plantdoc/train/Tomato Early blight leaf/b54d0e40027ff5e90e8ba7e1e9abf9bd--garden-guide-garden-ideas.jpg,0
+plantdoc/train/Tomato Septoria leaf spot/b54d0e40027ff5e90e8ba7e1e9abf9bd.jpg,23,train,duplicate_label_conflict,plantdoc/train/Tomato Early blight leaf/b54d0e40027ff5e90e8ba7e1e9abf9bd--garden-guide-garden-ideas.jpg,0
+plantdoc/train/Tomato Early blight leaf/tomato_D2b-Early-blight---RPitblado_zoom.jpg,20,train,duplicate_in_plantdoc,plantdoc/train/Tomato Early blight leaf/confused-bacterial-canker-early-blight-zoom.JPG.jpg,4
+plantdoc/train/Tomato Early blight leaf/p1020084s.jpg,20,train,duplicate_label_conflict,plantdoc/train/Tomato Early blight leaf/p1020084s.jpg,0
+plantdoc/train/Tomato leaf late blight/tomato_late-blight_04_zoom.jpg,21,train,duplicate_label_conflict,plantdoc/train/Tomato Early blight leaf/p1020084s.jpg,0
+plantdoc/train/Tomato leaf late blight/IMG_5360.jpg,21,train,duplicate_in_plantdoc,plantdoc/train/Tomato leaf late blight/20150619d.jpg,0
+plantdoc/train/Tomato leaf late blight/LateBlightLeaf.jpg,21,train,duplicate_in_plantdoc,plantdoc/train/Tomato leaf late blight/924977LateBlightLeaf.jpg,0
+plantdoc/train/Tomato leaf late blight/symptoms_of_late_blight.jpg2__0.jpg,21,train,duplicate_in_plantdoc,plantdoc/train/Tomato leaf late blight/TomatoLateBlight-3-Underside-2ebj05b-300x225.jpg,0
+plantdoc/train/Tomato leaf late blight/late_blight1.jpg,21,train,duplicate_in_plantdoc,plantdoc/test/Tomato leaf late blight/18c.jpg,0
+plantdoc/train/Tomato leaf yellow virus/tomato-yellow-leaf-curl-disease.jpg,25,train,duplicate_label_conflict,plantdoc/train/Tomato leaf yellow virus/tomato-yellow-leaf-curl-disease.jpg,0
+plantdoc/train/Tomato mold leaf/tylc.jpg,22,train,duplicate_label_conflict,plantdoc/train/Tomato leaf yellow virus/tomato-yellow-leaf-curl-disease.jpg,0
+plantdoc/train/Tomato Septoria leaf spot/eb56b488e349c2de423ab6afbcc4bd5b.jpg,23,train,duplicate_in_plantdoc,plantdoc/train/Tomato Septoria leaf spot/5c77186a4ea326e5495c9d03cd89ce16.jpg,0
+plantdoc/train/Tomato Septoria leaf spot/tomatofactsheet.png.png,23,train,duplicate_in_plantdoc,plantdoc/train/Tomato Septoria leaf spot/Septoria-Tomato.jpg,2
+plantdoc/train/Tomato Septoria leaf spot/early-blight-septoria-ls-fig-3.jpg,23,train,duplicate_in_plantdoc,plantdoc/test/Tomato Septoria leaf spot/early-blight-septoria-ls-fig-3.jpg,0
+plantdoc/train/Tomato Septoria leaf spot/xgray-leaf-spot.jpg.pagespeed.ic.ltF8KfKtQ1.jpg,23,train,duplicate_in_plantdoc,plantdoc/train/Tomato Septoria leaf spot/gray-leaf-spot.jpg,0
+plantdoc/train/Tomato Septoria leaf spot/tomato-septoria-3.jpg,23,train,duplicate_in_plantdoc,plantdoc/train/Tomato Septoria leaf spot/tomato-septoria-3-500x384.jpg,0
+plantdoc/train/Tomato Septoria leaf spot/tomato-septoria-5.jpg,23,train,duplicate_in_plantdoc,plantdoc/train/Tomato Septoria leaf spot/tomato-septoria-5-500x384.jpg,0
+plantdoc/train/Tomato leaf mosaic virus/ab40cce958c60d8b6e0ec2e4fdb8f526.jpg,24,train,duplicate_label_conflict,plantdoc/train/Tomato leaf mosaic virus/ab40cce958c60d8b6e0ec2e4fdb8f526.jpg,0
+plantdoc/train/Tomato leaf yellow virus/Tomato2.jpg,25,train,duplicate_label_conflict,plantdoc/train/Tomato leaf mosaic virus/ab40cce958c60d8b6e0ec2e4fdb8f526.jpg,2
+plantdoc/train/Tomato leaf yellow virus/tomato-plant-virus-tomato-yellow-leaf-curl-virus-tomato-plant-disease-mosaic-virus.jpg,25,train,duplicate_in_plantdoc,plantdoc/train/Tomato leaf yellow virus/TYLCVDFerrinlr.jpg,2
+plantdoc/train/Tomato leaf yellow virus/tylcv-seminar-1-638.jpg,25,train,duplicate_in_plantdoc,plantdoc/test/Tomato leaf yellow virus/tylcv-seminar-1-638.jpg,0
+plantdoc/train/Tomato leaf late blight/TomatoLateBlightTop.jpg,21,train,near_duplicate_of_plantvillage,plantvillage/raw/color/Apple___healthy/f09b090f-bff1-4fc9-87ad-1b9e05373698___RS_HL 6035.JPG,4

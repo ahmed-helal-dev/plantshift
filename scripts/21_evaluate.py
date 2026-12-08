@@ -1,4 +1,4 @@
-"""Labs 7, 10, 14 - Score a trained model on one or more splits and save its predictions.
+"""Score a trained model on one or more splits and save its predictions.
 
   python scripts/21_evaluate.py --run r50_plain_s0 --splits pv_val pv_val_paste
   python scripts/21_evaluate.py --run r50_plain_s0 --splits pv_labtest pd_test
@@ -15,10 +15,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import torch
 from torch.utils.data import DataLoader
 
-from src.common import ARTIFACTS, OUTPUTS, crop_index, data_root, save_preds
+from src.common import ARTIFACTS, OUTPUTS, crop_index, data_root, get_device, save_preds
 from src.data import eval_transform, split_dataset, texture_files
 from src.engine import predict
-from src.hashing import verify_frozen
+from src.hashing import check_before_test
 from src.metrics import summarize
 from src.model import load_model
 
@@ -36,12 +36,10 @@ def main():
     ap.add_argument("--dtd-root")
     args = ap.parse_args()
     root = data_root(args.data_root)
-    dev = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    dev = get_device()
     model, meta = load_model(Path(args.runs_root) / args.run / "model.pt", dev)
     tag = args.run + ("_tta" if args.tta else "")
-    if any(s in ("pd_test", "pd_rest", "pv_labtest") for s in args.splits):
-        verify_frozen()                                   # never score a changed test set
-        print("Test split: report this number, do NOT change anything because of it.")
+    check_before_test(args.splits)                        # never score a changed test set
     results = {}
     for split in args.splits:
         textures = texture_files(args.dtd_root or root / "dtd") if split == "pv_val_paste" else []

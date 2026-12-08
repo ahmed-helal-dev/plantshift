@@ -122,9 +122,9 @@ def main():
     run("scripts/06_example_grid.py")
     run("scripts/07_paste_preview.py", "--n", "4")
     run("scripts/04_spot_check.py", "sample")
-    fill("splits/spot_check.csv", "verdict", ["ok", "ok", "ok", "wrong", "unsure"])
+    fill("splits/spot_check.csv", "first_pass", ["ok", "ok", "ok", "wrong", "unsure"])
     run("scripts/04_spot_check.py", "summarize")
-    run("scripts/10_baseline_majority.py")
+    run("scripts/10_baseline_majority.py", "--splits", "pv_val", "pd_test")
     if importlib.util.find_spec("open_clip"):
         run("scripts/11_baseline_clip.py", "--pretrained", "none", "--splits", "pd_test",
             "--workers", "0")

@@ -1,4 +1,4 @@
-"""Lab 8 - Example figure for the reports: one lab and one field image for six classes.
+"""Example figure for the reports: one lab and one field image for six classes.
   python scripts/06_example_grid.py --classes 0 8 13 19 21 25
 Writes outputs/figures/examples.png. Blur any face before the figure is published.
 """

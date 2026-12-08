@@ -1,10 +1,11 @@
-"""Lab 6b - Pretrained baseline: CLIP ViT-B/16 zero-shot, no task-specific training (owner: AA).
+"""Pretrained baseline: CLIP ViT-B/16 zero-shot, no task-specific training.
 
 Each class gets a few text prompts ("a photo of a tomato leaf with early blight");
 their embeddings are averaged into one class vector. An image is assigned the class
 whose vector has the highest cosine similarity with the image embedding.
 The prompts below are fixed before scoring PlantDoc; check them on pv_val only.
-  python scripts/11_baseline_clip.py --splits pv_val pv_labtest pd_test
+  python scripts/11_baseline_clip.py --splits pv_val pv_val_paste         # validation only
+  python scripts/11_baseline_clip.py --splits pv_val pv_labtest pd_test   # final tables
 """
 import argparse
 import sys
@@ -17,12 +18,13 @@ import open_clip
 import torch
 from torch.utils.data import DataLoader
 
-from src.common import crop_index, data_root, load_class_map, save_preds
-from src.data import split_dataset
+from src.common import crop_index, data_root, get_device, load_class_map, save_preds
+from src.data import split_dataset, texture_files
+from src.hashing import check_before_test
 from src.metrics import summarize
 
-TEMPLATES = ["a photo of a {}.", "a close-up photo of a {}.", "a photo of a {}, a plant disease.",
-             "a field photo of a {}."]
+TEMPLATES = ["a photo of a {}.", "a close-up photo of a {}.", "a field photo of a {}."]
+DISEASE_TEMPLATE = "a photo of a {}, a plant disease."     # not used for the healthy classes
 
 
 def description(row: dict) -> str:
@@ -35,7 +37,8 @@ def description(row: dict) -> str:
 def class_vectors(model, tokenizer, device) -> torch.Tensor:
     vectors = []
     for row in load_class_map():
-        tokens = tokenizer([t.format(description(row)) for t in TEMPLATES]).to(device)
+        templates = TEMPLATES + ([] if row["condition"] == "healthy" else [DISEASE_TEMPLATE])
+        tokens = tokenizer([t.format(description(row)) for t in templates]).to(device)
         emb = model.encode_text(tokens).float()
         emb = emb / emb.norm(dim=-1, keepdim=True)
         mean = emb.mean(0)
@@ -46,20 +49,24 @@ def class_vectors(model, tokenizer, device) -> torch.Tensor:
 def main():
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--splits", nargs="+", default=["pv_val", "pv_labtest", "pd_test"])
-    ap.add_argument("--arch", default="ViT-B-16")
+    ap.add_argument("--splits", nargs="+", default=["pv_val"])
+    # "quickgelu" matters: OpenAI's weights were trained with this activation. With the plain
+    # "ViT-B-16" config the same weights score much lower (validation macro-F1 0.174, not 0.250).
+    ap.add_argument("--arch", default="ViT-B-16-quickgelu")
     ap.add_argument("--pretrained", default="openai", help="'none' = random weights (tests)")
     ap.add_argument("--name", default="clip_vitb16")
     ap.add_argument("--data-root")
     ap.add_argument("--workers", type=int, default=2)
     args = ap.parse_args()
-    device = "cuda" if torch.cuda.is_available() else "cpu"
+    check_before_test(args.splits)
+    device, root = get_device(), data_root(args.data_root)
     pretrained = None if args.pretrained == "none" else args.pretrained
     model, _, preprocess = open_clip.create_model_and_transforms(args.arch, pretrained=pretrained)
     model = model.to(device).eval()
     text = class_vectors(model, open_clip.get_tokenizer(args.arch), device)
     for split in args.splits:
-        ds = split_dataset(split, data_root(args.data_root), preprocess)
+        textures = texture_files(root / "dtd") if split == "pv_val_paste" else []
+        ds = split_dataset(split, root, preprocess, textures)
         probs, ys = [], []
         with torch.no_grad():
             for x, y, _ in DataLoader(ds, batch_size=64, num_workers=args.workers):

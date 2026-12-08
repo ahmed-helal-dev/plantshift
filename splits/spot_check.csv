@@ -1,0 +1,271 @@
+id,path,label,class,first_pass,reason,review,reviewed_by
+00-0,plantdoc/train/Apple Scab Leaf/AppleScab02.jpg,0,apple_scab,ok,,ok,Ahmed
+00-1,plantdoc/train/Apple Scab Leaf/scab-venturia-inaequalis-development-of-disease-on-the-stem-upper-B359MJ.jpg,0,apple_scab,unsure,plant does not look like apple,ok,Ahmed
+00-2,plantdoc/train/Apple Scab Leaf/applescableaf-pcd.jpg,0,apple_scab,ok,,,
+00-3,plantdoc/test/Apple Scab Leaf/apples_apple-scab_10_zoom.jpg,0,apple_scab,ok,,,
+00-4,plantdoc/test/Apple Scab Leaf/apple%20scabnew.jpg,0,apple_scab,ok,,,
+00-5,plantdoc/train/Apple Scab Leaf/applescab_lf.jpg,0,apple_scab,unsure,"several leaf types, dark lesions",ok,Ahmed
+00-6,plantdoc/train/Apple Scab Leaf/inaequalis1b.jpg,0,apple_scab,ok,,,
+00-7,plantdoc/train/Apple Scab Leaf/apple-scab-venturia-inaequalis-early-leaf-infection-and-mycelium-bxbd0k.jpg,0,apple_scab,ok,,,
+00-8,plantdoc/train/Apple Scab Leaf/apple-scab-disease-tree-fungus-906x391.jpg,0,apple_scab,unsure,round spots could be another leaf spot,ok,Ahmed
+00-9,plantdoc/train/Apple Scab Leaf/scab_large.jpg,0,apple_scab,unsure,red-edged spots could be another leaf spot,ok,Ahmed
+01-0,plantdoc/train/Apple rust leaf/20170524_195105-1k1eu8b.jpg,1,apple_cedar_apple_rust,ok,,,
+01-1,plantdoc/train/Apple rust leaf/cedar%20apple%20rust%20upper%20leaf%20surface%20S%20ne%20OH%20RA%209-2-16.jpg,1,apple_cedar_apple_rust,unsure,leaf shape looks like hawthorn,ok,Ahmed
+01-2,plantdoc/train/Apple rust leaf/CedarApple_Rust168.jpg,1,apple_cedar_apple_rust,ok,,,
+01-3,plantdoc/train/Apple rust leaf/cedar_apple_rust_3.JPG?1362772840.jpg,1,apple_cedar_apple_rust,ok,,,
+01-4,plantdoc/train/Apple rust leaf/CAR1.jpg,1,apple_cedar_apple_rust,ok,,ok,Ahmed
+01-5,plantdoc/train/Apple rust leaf/apples_rusts+frogs-eye.jpg,1,apple_cedar_apple_rust,unsure,"two-photo image, the second one is black rot",ok,Ahmed
+01-6,plantdoc/train/Apple rust leaf/thumb-20130802_112143.jpg,1,apple_cedar_apple_rust,ok,,,
+01-7,plantdoc/train/Apple rust leaf/Apple_RustSpots2.jpg,1,apple_cedar_apple_rust,ok,,,
+01-8,plantdoc/train/Apple rust leaf/PLPATH-FRU-02-cedar-apple-rust-figure-1.jpg,1,apple_cedar_apple_rust,ok,,,
+01-9,plantdoc/test/Apple rust leaf/0605_Rust-induced_leafspot.jpg,1,apple_cedar_apple_rust,ok,,,
+02-0,plantdoc/test/Apple leaf/apple-leaf-14319997.jpg,2,apple_healthy,unsure,leaf could be pear,ok,Ahmed
+02-1,plantdoc/train/Apple leaf/AppleLeavesInRain.jpg,2,apple_healthy,ok,,,
+02-2,plantdoc/train/Apple leaf/Apple-Leaves-Diabetes.jpg,2,apple_healthy,ok,,,
+02-3,plantdoc/train/Apple leaf/CRABAPPLE_leaves.jpg,2,apple_healthy,ok,,,
+02-4,plantdoc/train/Apple leaf/green-apple-leaf-slice-isolated-white-ripe-background-clipping-path-42352971.jpg,2,apple_healthy,ok,,,
+02-5,plantdoc/test/Apple leaf/20180511_090912-14gtw8a-e1526047952754.jpg,2,apple_healthy,ok,,,
+02-6,plantdoc/train/Apple leaf/stock-photo-fresh-apple-leaf-isolated-on-white-collection-407823346.jpg,2,apple_healthy,ok,,,
+02-7,plantdoc/train/Apple leaf/stock-photo-one-green-leaf-of-apple-tree-isolated-on-white-background-close-up-studio-photography-102522179.jpg,2,apple_healthy,ok,,,
+02-8,plantdoc/train/Apple leaf/stock-photo-apple-leaves-isolated-on-the-white-background-729570907.jpg,2,apple_healthy,ok,,ok,Ahmed
+02-9,plantdoc/train/Apple leaf/stock-photo-apple-leaves-isolated-on-white-background-232913425.jpg,2,apple_healthy,unsure,four leaves that do not look like one species,ok,Ahmed
+03-0,plantdoc/train/Bell_pepper leaf spot/03.jpg,3,bell_pepper_bacterial_spot,ok,,ok,Ahmed
+03-1,plantdoc/train/Bell_pepper leaf spot/G3O1I.jpg,3,bell_pepper_bacterial_spot,ok,,,
+03-2,plantdoc/train/Bell_pepper leaf spot/05.jpg,3,bell_pepper_bacterial_spot,ok,,,
+03-3,plantdoc/train/Bell_pepper leaf spot/Pepper-problem.jpg,3,bell_pepper_bacterial_spot,ok,,,
+03-4,plantdoc/train/Bell_pepper leaf spot/0000.jpg,3,bell_pepper_bacterial_spot,ok,,,
+03-5,plantdoc/train/Bell_pepper leaf spot/gray-leaf-spot-disease-on-260nw-559799659.jpg,3,bell_pepper_bacterial_spot,wrong,"file name says gray leaf spot, another pepper disease",wrong,Ahmed
+03-6,plantdoc/train/Bell_pepper leaf spot/IMG_0945.jpg,3,bell_pepper_bacterial_spot,ok,,,
+03-7,plantdoc/train/Bell_pepper leaf spot/pepper_V5a.jpg,3,bell_pepper_bacterial_spot,ok,,,
+03-8,plantdoc/train/Bell_pepper leaf spot/Bacterial_leaf_spot_symptoms.jpg,3,bell_pepper_bacterial_spot,ok,,,
+03-9,plantdoc/train/Bell_pepper leaf spot/TCSV_Pepper%20%285%29.jpg,3,bell_pepper_bacterial_spot,wrong,"file name says TCSV, a tomato/pepper virus",wrong,Ahmed
+04-0,plantdoc/train/Bell_pepper leaf/leaves.jpg,4,bell_pepper_healthy,ok,,,
+04-1,plantdoc/test/Bell_pepper leaf/IMG_1629.JPG?1507122477.jpg,4,bell_pepper_healthy,ok,,,
+04-2,plantdoc/train/Bell_pepper leaf/Bell-pepper-plant.JPG.jpg,4,bell_pepper_healthy,ok,,,
+04-3,plantdoc/train/Bell_pepper leaf/img_2509_b.jpg,4,bell_pepper_healthy,ok,,ok,Ahmed
+04-4,plantdoc/test/Bell_pepper leaf/pepper_leaf.jpg,4,bell_pepper_healthy,ok,,,
+04-5,plantdoc/train/Bell_pepper leaf/stock-photo-black-pepper-plant-with-green-berries-and-leaves-555241408.jpg,4,bell_pepper_healthy,wrong,"black pepper plant (Piper nigrum), not bell pepper",wrong,Ahmed
+04-6,plantdoc/train/Bell_pepper leaf/DSCN0652.jpg,4,bell_pepper_healthy,ok,,,
+04-7,plantdoc/train/Bell_pepper leaf/file.php?id=18598&t=1.jpg,4,bell_pepper_healthy,wrong,"leaf has large bleached and dark lesions, not healthy",wrong,Ahmed
+04-8,plantdoc/train/Bell_pepper leaf/ee4ab32985e0f26d556ab9d6ac7d0a35.jpg,4,bell_pepper_healthy,ok,,,
+04-9,plantdoc/train/Bell_pepper leaf/leaves11.jpg,4,bell_pepper_healthy,unsure,yellowing between the veins,unsure,Ahmed
+05-0,plantdoc/train/Blueberry leaf/Blueberry165.JPG.jpg,5,blueberry_healthy,ok,,,
+05-1,plantdoc/train/Blueberry leaf/blueberry-fruit-leaf-closeup-isolated-white-58260795.jpg,5,blueberry_healthy,ok,,,
+05-2,plantdoc/train/Blueberry leaf/blueberry_leaves_berries_fresh_wood_1280x960_hd-wallpaper-1763513.jpg,5,blueberry_healthy,ok,,,
+05-3,plantdoc/train/Blueberry leaf/lb_blueberry1.jpg,5,blueberry_healthy,ok,,,
+05-4,plantdoc/train/Blueberry leaf/Blueberry-leaves.jpg,5,blueberry_healthy,ok,,ok,Ahmed
+05-5,plantdoc/train/Blueberry leaf/stock-photo-leaf-blueberry-57690040.jpg,5,blueberry_healthy,ok,,,
+05-6,plantdoc/train/Blueberry leaf/P1200644+Vaccinium+alaskaense+Alaska+Blueberry+cr.jpg,5,blueberry_healthy,unsure,dark patches on the leaves,ok,Ahmed
+05-7,plantdoc/train/Blueberry leaf/IMG_8698.JPG.jpg,5,blueberry_healthy,wrong,"clear brown leaf spots, not healthy",wrong,Ahmed
+05-8,plantdoc/train/Blueberry leaf/IMG_9275.JPG.jpg,5,blueberry_healthy,unsure,shoot tip is damaged,unsure,Ahmed
+05-9,plantdoc/train/Blueberry leaf/Fruit-Blueberry-Northblue.jpg,5,blueberry_healthy,ok,,,
+06-0,plantdoc/train/Cherry leaf/IMG_5892_original.JPG?1500348823.jpg,6,cherry_healthy,ok,,,
+06-1,plantdoc/train/Cherry leaf/wild-and-choke-cherry-leaves_edited-1.jpg,6,cherry_healthy,ok,,,
+06-2,plantdoc/train/Cherry leaf/1b9155649757248759cdbe7d83cc94c0.jpg,6,cherry_healthy,ok,,,
+06-3,plantdoc/train/Cherry leaf/7%20CHOKE%20CHERRY.jpg,6,cherry_healthy,ok,,,
+06-4,plantdoc/train/Cherry leaf/radish-black-cherry-fruits-leaves.jpg,6,cherry_healthy,ok,,,
+06-5,plantdoc/test/Cherry leaf/red-cherry-tree-leaf-isolated-crisp-white-background-35742030.jpg,6,cherry_healthy,ok,,ok,Ahmed
+06-6,plantdoc/train/Cherry leaf/yoshino-weeping-cherry-tree2.jpg,6,cherry_healthy,ok,,,
+06-7,plantdoc/train/Cherry leaf/Catalina%20Island%20Cherry.JPG.jpg,6,cherry_healthy,ok,,,
+06-8,plantdoc/train/Cherry leaf/Carolina%2BCherry%2BLaurel%2Bproblem1.jpg,6,cherry_healthy,wrong,"browned leaf edges and file name says ""problem"", not healthy",wrong,Ahmed
+06-9,plantdoc/train/Cherry leaf/ECE47.jpg,6,cherry_healthy,ok,,,
+07-0,plantdoc/train/Corn Gray leaf spot/cornGLS2.jpg,7,corn_gray_leaf_spot,ok,,,
+07-1,plantdoc/train/Corn Gray leaf spot/gray%20leaf%20spot.jpg,7,corn_gray_leaf_spot,ok,,ok,Ahmed
+07-2,plantdoc/train/Corn Gray leaf spot/2015Corn_Hail_Taylor_PH%2B%25282%2529.JPG.jpg,7,corn_gray_leaf_spot,ok,,,
+07-3,plantdoc/train/Corn Gray leaf spot/22-broders-CR-Gray-leaf-spot-corn.jpg,7,corn_gray_leaf_spot,ok,,,
+07-4,plantdoc/train/Corn Gray leaf spot/Gray%20leaf%20spot-Adam%20Sisson%20%2856%29%20copy-400x267.jpg,7,corn_gray_leaf_spot,ok,,,
+07-5,plantdoc/train/Corn Gray leaf spot/Gray-leaf-spot.jpg,7,corn_gray_leaf_spot,ok,,,
+07-6,plantdoc/train/Corn Gray leaf spot/0796.16graylspot.jpg,7,corn_gray_leaf_spot,ok,,,
+07-7,plantdoc/train/Corn Gray leaf spot/Figure%201%20Gray%20leaf%20spot%20and%20Northern%20corn%20leaf%20blight.jpg,7,corn_gray_leaf_spot,unsure,"two-photo image, the second one is northern leaf blight",ok,Ahmed
+07-8,plantdoc/train/Corn Gray leaf spot/cp_A-325_gray_leaf_spot_article.jpg,7,corn_gray_leaf_spot,unsure,"dried leaf, lesions not visible enough",ok,Ahmed
+07-9,plantdoc/train/Corn Gray leaf spot/FJ_018_F16271-3.jpg,7,corn_gray_leaf_spot,ok,,,
+08-0,plantdoc/train/Corn leaf blight/Risk+factors+for+Goss%E2%80%99s+wilt+and+leaf+blight+Percent+surface+residue.jpg,8,corn_northern_leaf_blight,wrong,"slide about Goss's wilt, another corn disease",wrong,Ahmed
+08-1,plantdoc/train/Corn leaf blight/dsc5582.jpg,8,corn_northern_leaf_blight,unsure,symptoms too far away,ok,Ahmed
+08-2,plantdoc/train/Corn leaf blight/20160812__13ST_xanthomonas~1.jpg,8,corn_northern_leaf_blight,wrong,file name says Xanthomonas (bacterial leaf streak),wrong,Ahmed
+08-3,plantdoc/train/Corn leaf blight/FJ_018_F16271-2.jpg,8,corn_northern_leaf_blight,ok,,,
+08-4,plantdoc/train/Corn leaf blight/Kelley%20NCLB.jpg,8,corn_northern_leaf_blight,ok,,ok,Ahmed
+08-5,plantdoc/train/Corn leaf blight/Corn-GLS-Picture2-e1403817927977-1024x416.jpg,8,corn_northern_leaf_blight,wrong,"file name says GLS (gray leaf spot), lesions match",wrong,Ahmed
+08-6,plantdoc/train/Corn leaf blight/corn-bacterial-leaf-streak-V4-AdamsCnty-THartman-F1a.jpg,8,corn_northern_leaf_blight,wrong,file name says bacterial leaf streak,wrong,Ahmed
+08-7,plantdoc/train/Corn leaf blight/CmyiAkUUIAAqSEa.jpg,8,corn_northern_leaf_blight,ok,,,
+08-8,plantdoc/train/Corn leaf blight/Northern-corn-leafblight.jpg,8,corn_northern_leaf_blight,ok,,,
+08-9,plantdoc/test/Corn leaf blight/Corn-SCLB-2017-1.jpg,8,corn_northern_leaf_blight,wrong,file name says SCLB (southern corn leaf blight),wrong,Ahmed
+09-0,plantdoc/train/Corn rust leaf/g14-1680-6.jpg,9,corn_common_rust,unsure,could be southern rust,wrong,Abdullah
+09-1,plantdoc/train/Corn rust leaf/southern-rust-upper-side-576x1024.jpg,9,corn_common_rust,wrong,"file name says southern rust, not common rust",wrong,Abdullah
+09-2,plantdoc/train/Corn rust leaf/IMG_20130620_190316.jpg,9,corn_common_rust,ok,,,
+09-3,plantdoc/train/Corn rust leaf/5833328024_724f1df3f2_b.jpg,9,corn_common_rust,ok,,,
+09-4,plantdoc/train/Corn rust leaf/swcdg4.jpg,9,corn_common_rust,ok,,wrong,Abdullah
+09-5,plantdoc/train/Corn rust leaf/image1.jpg,9,corn_common_rust,ok,,,
+09-6,plantdoc/test/Corn rust leaf/2256-body-1501555581-1.jpg,9,corn_common_rust,unsure,could be southern rust,unsure,Abdullah
+09-7,plantdoc/train/Corn rust leaf/sweetcorn_Rust-2_zoom.jpg,9,corn_common_rust,ok,,,
+09-8,plantdoc/train/Corn rust leaf/GetStoredImage?symbolicName=originalX19261YsiteXDTNYcatalogXcatalog%20&category=CMS.jpg,9,corn_common_rust,ok,,,
+09-9,plantdoc/train/Corn rust leaf/IMG_1841.jpg,9,corn_common_rust,ok,,,
+10-0,plantdoc/train/grape leaf black rot/Black_Rot_of_Grapes1154.jpg,10,grape_black_rot,ok,,,
+10-1,plantdoc/train/grape leaf black rot/DSCN1228.jpg,10,grape_black_rot,ok,,,
+10-2,plantdoc/train/grape leaf black rot/3_21_14-Caption-Black-Rot-leaf-infection..jpg,10,grape_black_rot,ok,,,
+10-3,plantdoc/test/grape leaf black rot/03gb.jpg,10,grape_black_rot,ok,,ok,Abdullah
+10-4,plantdoc/train/grape leaf black rot/Black_rot_on_grape_leaves5.jpg,10,grape_black_rot,ok,,,
+10-5,plantdoc/test/grape leaf black rot/piano%20gully%20spray%20seed%20damage%2006%20%289%29.JPG.jpg,10,grape_black_rot,wrong,file name says spray damage,wrong,Abdullah
+10-6,plantdoc/train/grape leaf black rot/0gb.jpg,10,grape_black_rot,ok,,,
+10-7,plantdoc/train/grape leaf black rot/8-21-Anthracnose-shotholing-ANNEMIEK.jpg,10,grape_black_rot,wrong,"file name says anthracnose, not a grape leaf shape",wrong,Abdullah
+10-8,plantdoc/train/grape leaf black rot/Black_Rot_of_Grapes1153.jpg,10,grape_black_rot,ok,,,
+10-9,plantdoc/train/grape leaf black rot/35327886795_6f608e0eaa_b.jpg,10,grape_black_rot,ok,,,
+11-0,plantdoc/train/grape leaf/grapeleaf4.JPG.jpg,11,grape_healthy,ok,,,
+11-1,plantdoc/train/grape leaf/10178grape_leaf.jpg,11,grape_healthy,ok,,,
+11-2,plantdoc/train/grape leaf/grape-leaves-1.jpg,11,grape_healthy,ok,,,
+11-3,plantdoc/train/grape leaf/grape-leaves-picture-id108483523?k=6&m=108483523&s=612x612&w=0&h=hBDI-YPeBffgjjZzbHsAaCfARsflsveT1NbcncLft5Y=.jpg,11,grape_healthy,ok,,,
+11-4,plantdoc/train/grape leaf/Grape_leaf_01.jpg,11,grape_healthy,ok,,,
+11-5,plantdoc/train/grape leaf/p1010008.jpg,11,grape_healthy,ok,,,
+11-6,plantdoc/train/grape leaf/iisland-grape-leaves.jpg,11,grape_healthy,ok,,ok,Abdullah
+11-7,plantdoc/test/grape leaf/730-grape-leaf-2560x1600-nature-wallpaper.jpg,11,grape_healthy,ok,,,
+11-8,plantdoc/train/grape leaf/grape-leaf-dew-465884.jpg,11,grape_healthy,ok,,,
+11-9,plantdoc/train/grape leaf/img_20160701_155626898_hdr.jpg,11,grape_healthy,ok,,,
+12-0,plantdoc/train/Peach leaf/Dwarf-Red-Leaf-Peach-leaves-closeup.jpg,12,peach_healthy,ok,,,
+12-1,plantdoc/train/Peach leaf/peach-1024x754.jpg,12,peach_healthy,ok,,,
+12-2,plantdoc/train/Peach leaf/P1015750.JPG.jpg,12,peach_healthy,ok,,ok,Abdullah
+12-3,plantdoc/train/Peach leaf/H2c1o.jpg,12,peach_healthy,wrong,"strong yellow mottling on all leaves, not healthy",wrong,Abdullah
+12-4,plantdoc/train/Peach leaf/Sweet-September-Yellow-Peach.jpg,12,peach_healthy,ok,,,
+12-5,plantdoc/test/Peach leaf/00pe.jpg,12,peach_healthy,ok,,,
+12-6,plantdoc/train/Peach leaf/1343.jpg,12,peach_healthy,wrong,"caption on the photo says plum pox virus, not healthy",wrong,Abdullah
+12-7,plantdoc/train/Peach leaf/stock-photo-two-sides-of-peach-leaf-isolate-on-white-17407162.jpg,12,peach_healthy,ok,,,
+12-8,plantdoc/train/Peach leaf/P1015775.JPG.jpg,12,peach_healthy,ok,,,
+12-9,plantdoc/train/Peach leaf/22+August+2013+008-1.jpg,12,peach_healthy,ok,,,
+13-0,plantdoc/train/Potato leaf early blight/2D1A9552.jpg,13,potato_early_blight,unsure,could be late blight,wrong,Abdullah
+13-1,plantdoc/train/Potato leaf early blight/fac66s01a.jpg,13,potato_early_blight,ok,,,
+13-2,plantdoc/train/Potato leaf early blight/IMG_0022.jpg,13,potato_early_blight,unsure,could be late blight,unsure,Abdullah
+13-3,plantdoc/train/Potato leaf early blight/f204d9b6516c961f48502e0b7ae3f746.jpg,13,potato_early_blight,wrong,"lobed tomato-type leaf, not potato",unsure,Abdullah
+13-4,plantdoc/train/Potato leaf early blight/potato-early-blight-alternaria-alternata-target-spot-lesions-on-a-by64yw.jpg,13,potato_early_blight,ok,,,
+13-5,plantdoc/train/Potato leaf early blight/a_solani.jpg,13,potato_early_blight,wrong,"lobed tomato leaf, not potato",unsure,Abdullah
+13-6,plantdoc/train/Potato leaf early blight/early-blight-alternaria-alternata-leaf-spotting-on-potato-leaf-ACG5WF.jpg,13,potato_early_blight,ok,,ok,Abdullah
+13-7,plantdoc/train/Potato leaf early blight/Close-up-view-of-blight-lesion-on-leaf-of-potato-c-Blackthorn-Arable-615x346.jpg,13,potato_early_blight,wrong,"white growth on the underside of the lesion, looks like late blight",wrong,Abdullah
+13-8,plantdoc/train/Potato leaf early blight/21-late%20blight-early%20symptoms%20potato.jpg,13,potato_early_blight,wrong,file name says late blight,wrong,Abdullah
+13-9,plantdoc/train/Potato leaf early blight/alternaria%20%2824%29.JPG.jpg,13,potato_early_blight,ok,,,
+14-0,plantdoc/train/Potato leaf late blight/potatolb_branchx500.jpg,14,potato_late_blight,ok,,,
+14-1,plantdoc/train/Potato leaf late blight/CzFxqKtWEAA4U3g.jpg,14,potato_late_blight,ok,,,
+14-2,plantdoc/train/Potato leaf late blight/fi000293.jpg,14,potato_late_blight,ok,,,
+14-3,plantdoc/train/Potato leaf late blight/B2750121-Potato_late_blight-SPL.jpg,14,potato_late_blight,ok,,,
+14-4,plantdoc/train/Potato leaf late blight/3782849713_398f3a1086_b.jpg,14,potato_late_blight,unsure,symptoms too far away,unsure,Abdullah
+14-5,plantdoc/train/Potato leaf late blight/LateBlightFig3new.jpg,14,potato_late_blight,ok,,,
+14-6,plantdoc/train/Potato leaf late blight/late-blight-leaves.jpg,14,potato_late_blight,wrong,"lobed tomato leaves, not potato",wrong,Abdullah
+14-7,plantdoc/train/Potato leaf late blight/LateBlight02.jpg,14,potato_late_blight,ok,,ok,Abdullah
+14-8,plantdoc/train/Potato leaf late blight/potato-solanum-tuberosum-late-blight.jpg,14,potato_late_blight,unsure,"three-photo image, one looks like early blight",ok,Abdullah
+14-9,plantdoc/train/Potato leaf late blight/Late-blight-on-leaf-email.jpg,14,potato_late_blight,ok,,,
+15-0,plantdoc/train/Raspberry leaf/red_raspberry03.jpg,15,raspberry_healthy,ok,,ok,Abdullah
+15-1,plantdoc/train/Raspberry leaf/c-204-raspberry.jpg,15,raspberry_healthy,ok,,,
+15-2,plantdoc/train/Raspberry leaf/iron-deficiency-symptoms-on-autumn-fruiting-raspberry-leaf-uk-garden-E4W77P.jpg,15,raspberry_healthy,wrong,"file name says iron deficiency, yellow between the veins",wrong,Abdullah
+15-3,plantdoc/train/Raspberry leaf/Black%20raspberry%20late%20leaf%20rust%20top%20view05F.JPG.jpg,15,raspberry_healthy,wrong,file name says late leaf rust,wrong,Abdullah
+15-4,plantdoc/train/Raspberry leaf/gardening+004.JPG.jpg,15,raspberry_healthy,ok,,,
+15-5,plantdoc/train/Raspberry leaf/raspberry-leaf-isolated-white-18415125.jpg,15,raspberry_healthy,ok,,,
+15-6,plantdoc/train/Raspberry leaf/img_0509.jpg,15,raspberry_healthy,ok,,,
+15-7,plantdoc/train/Raspberry leaf/IMG_1982.jpg,15,raspberry_healthy,ok,,,
+15-8,plantdoc/train/Raspberry leaf/groovy-raspberry4.jpg,15,raspberry_healthy,ok,,,
+15-9,plantdoc/train/Raspberry leaf/P1110947+Rubus+idaeus+fr+St.+Joe+River.JPG.jpg,15,raspberry_healthy,ok,,,
+16-0,plantdoc/train/Soyabean leaf/6.15.12+Soybeans+V3.JPG.jpg,16,soybean_healthy,ok,,,
+16-1,plantdoc/test/Soyabean leaf/stock-photo-soy-leaf-isolated-on-white-background-120961801.jpg,16,soybean_healthy,ok,,,
+16-2,plantdoc/train/Soyabean leaf/6898762496_5b9b6c22d3_z.jpg,16,soybean_healthy,wrong,"series of leaves with mosaic symptoms, not healthy",wrong,Abdullah
+16-3,plantdoc/train/Soyabean leaf/soy-964327_960_720.jpg,16,soybean_healthy,ok,,,
+16-4,plantdoc/test/Soyabean leaf/stock-photo-fresh-soy-leaves-isolated-on-white-94266130.jpg,16,soybean_healthy,ok,,,
+16-5,plantdoc/train/Soyabean leaf/kdeficiency2.jpg,16,soybean_healthy,wrong,"file name says potassium deficiency, yellow leaf edges",wrong,Abdullah
+16-6,plantdoc/train/Soyabean leaf/IMG_20150714_122008907.jpg,16,soybean_healthy,ok,,,
+16-7,plantdoc/train/Soyabean leaf/asoybeanleafcloseup.JPG.jpg,16,soybean_healthy,ok,,,
+16-8,plantdoc/train/Soyabean leaf/soybean-potassium-deficiency-2.jpg,16,soybean_healthy,wrong,"file name says potassium deficiency, yellow leaf edges",wrong,Abdullah
+16-9,plantdoc/test/Soyabean leaf/Soybean%20edamame%20leaf1.JPG.jpg,16,soybean_healthy,ok,,ok,Abdullah
+17-0,plantdoc/train/Squash Powdery mildew leaf/IMG_5606.jpg,17,squash_powdery_mildew,ok,,ok,Abdullah
+17-1,plantdoc/train/Squash Powdery mildew leaf/bfb5b4fb0d9a0dbe476ca7002b41fe4d.jpg,17,squash_powdery_mildew,ok,,,
+17-2,plantdoc/train/Squash Powdery mildew leaf/P1080620.JPG.jpg,17,squash_powdery_mildew,ok,,,
+17-3,plantdoc/train/Squash Powdery mildew leaf/3761.400x400_0_0.jpeg.jpg,17,squash_powdery_mildew,wrong,"cabbage-type leaf, not squash",wrong,Abdullah
+17-4,plantdoc/train/Squash Powdery mildew leaf/squash-with-mildew-2x.jpg,17,squash_powdery_mildew,ok,,,
+17-5,plantdoc/train/Squash Powdery mildew leaf/IW000047.jpg,17,squash_powdery_mildew,unsure,could be cucumber or melon,wrong,Abdullah
+17-6,plantdoc/train/Squash Powdery mildew leaf/white-mold-on-squash-plants-powdery-mildew-on-plant-leaves-how-to-get-rid-of-white-mold-on-squash-plants-white-mold-on-squash-plants.jpg,17,squash_powdery_mildew,ok,,,
+17-7,plantdoc/train/Squash Powdery mildew leaf/16775706591_0c1263e4b6_z.jpg,17,squash_powdery_mildew,ok,,,
+17-8,plantdoc/train/Squash Powdery mildew leaf/Moldy-Leaf-Pumpkin-plant.jpg,17,squash_powdery_mildew,ok,,,
+17-9,plantdoc/train/Squash Powdery mildew leaf/628x471.jpg,17,squash_powdery_mildew,ok,,,
+18-0,plantdoc/train/Strawberry leaf/guttation-on-the-leaves-of-a-strawberry-plant-leaf-guttation-BN3DM8.jpg,18,strawberry_healthy,ok,,,
+18-1,plantdoc/train/Strawberry leaf/18423_original.jpg,18,strawberry_healthy,unsure,some leaves have yellow and red edges,wrong,Abdullah
+18-2,plantdoc/train/Strawberry leaf/bfeba4aaa5a042494590b027686e1d16.jpg,18,strawberry_healthy,wrong,"chart of leaves with purple and yellow symptoms, not healthy",wrong,Abdullah
+18-3,plantdoc/test/Strawberry leaf/strawberry-leaves-isolated-white-17473157.jpg,18,strawberry_healthy,ok,,ok,Mohammad
+18-4,plantdoc/train/Strawberry leaf/leaves_comparison.jpg,18,strawberry_healthy,ok,,,
+18-5,plantdoc/train/Strawberry leaf/IMG_5392.JPG.jpg,18,strawberry_healthy,ok,,,
+18-6,plantdoc/train/Strawberry leaf/344d1150577229-strange-strawberry-leaves-unhealthy-maxim.jpg,18,strawberry_healthy,ok,,,
+18-7,plantdoc/train/Strawberry leaf/green-strawberry-leaf-isolated-white-single-background-78801856.jpg,18,strawberry_healthy,ok,,,
+18-8,plantdoc/train/Strawberry leaf/IMG_2780.jpg,18,strawberry_healthy,ok,,,
+18-9,plantdoc/train/Strawberry leaf/depositphotos_6570375-stock-photo-strawberry-leaf.jpg,18,strawberry_healthy,ok,,,
+19-0,plantdoc/train/Tomato leaf bacterial spot/bacterialspottomato2.jpg,19,tomato_bacterial_spot,ok,,ok,Mohammad
+19-1,plantdoc/train/Tomato leaf bacterial spot/tomato_bacterial-speck_03_zoom.jpg,19,tomato_bacterial_spot,wrong,"file name says bacterial speck, another tomato disease",wrong,Mohammad
+19-2,plantdoc/train/Tomato leaf bacterial spot/bc34aec4ea7f60a64e380fda44c2f380.jpg,19,tomato_bacterial_spot,wrong,"cannabis leaf, not tomato",wrong,Mohammad
+19-3,plantdoc/test/Tomato leaf bacterial spot/tomato_bacterial-speck_01_zoom.jpg,19,tomato_bacterial_spot,wrong,"file name says bacterial speck, another tomato disease",wrong,Mohammad
+19-4,plantdoc/train/Tomato leaf bacterial spot/tomato-plant-diseases-identification-leaf-spot-tomato-disease-tomato-plant-fungus-identification.jpg,19,tomato_bacterial_spot,unsure,could be Septoria leaf spot,wrong,Mohammad
+19-5,plantdoc/train/Tomato leaf bacterial spot/Figure-1-6.jpg,19,tomato_bacterial_spot,ok,,,
+19-6,plantdoc/train/Tomato leaf bacterial spot/bac.jpg,19,tomato_bacterial_spot,unsure,four-photo image with different symptoms,unsure,Mohammad
+19-7,plantdoc/test/Tomato leaf bacterial spot/Bacterial_spots563.jpg,19,tomato_bacterial_spot,unsure,leaf could be pepper,unsure,Mohammad
+19-8,plantdoc/train/Tomato leaf bacterial spot/a3fb24f84fe70e5d37352d13106531d6.jpg,19,tomato_bacterial_spot,ok,,,
+19-9,plantdoc/train/Tomato leaf bacterial spot/droppedImage_3.jpg,19,tomato_bacterial_spot,ok,,,
+20-0,plantdoc/train/Tomato Early blight leaf/tomato_early-blight_03_zoom.jpg,20,tomato_early_blight,ok,,,
+20-1,plantdoc/train/Tomato Early blight leaf/1576389-early%20blight%20symptoms.jpg,20,tomato_early_blight,ok,,,
+20-2,plantdoc/train/Tomato Early blight leaf/early-blight-or-target-spot-alternaria-solani-lesions-on-a-tomato-BY9J8R.jpg,20,tomato_early_blight,ok,,ok,Mohammad
+20-3,plantdoc/test/Tomato Early blight leaf/dscn3175.jpg,20,tomato_early_blight,ok,,,
+20-4,plantdoc/train/Tomato Early blight leaf/early-blight-of-tomato-tomato-1.jpg,20,tomato_early_blight,ok,,,
+20-5,plantdoc/train/Tomato Early blight leaf/2373320.jpg,20,tomato_early_blight,ok,,,
+20-6,plantdoc/train/Tomato Early blight leaf/droppedImage_3-1.jpg,20,tomato_early_blight,ok,,,
+20-7,plantdoc/train/Tomato Early blight leaf/20020531-early%20blight%20%20starts%20on%20lower%20leaves.jpg,20,tomato_early_blight,ok,,,
+20-8,plantdoc/train/Tomato Early blight leaf/Tomato-Early-Blight-e1513806873934.jpg,20,tomato_early_blight,ok,,,
+20-9,plantdoc/train/Tomato Early blight leaf/tomato-blight-soil-treatment-early-tomato-blight-in-a-microcosm-lower-leaves-curl-up-and-die-bulls-eye-lesions-tomato-fungus-soil-treatment.jpg,20,tomato_early_blight,unsure,plant does not look like tomato,ok,Mohammad
+21-0,plantdoc/train/Tomato leaf late blight/tomato_late-blight_05_zoom.jpg,21,tomato_late_blight,ok,,ok,Mohammad
+21-1,plantdoc/train/Tomato leaf late blight/Late_blight_on_tomato_leaf_%287871756748%29.jpg,21,tomato_late_blight,ok,,,
+21-2,plantdoc/train/Tomato leaf late blight/late_blight_tomato_unusual-symptomsx1200.jpg,21,tomato_late_blight,ok,,,
+21-3,plantdoc/train/Tomato leaf late blight/Tomato_Blight_Leaves.JPG.jpg,21,tomato_late_blight,ok,,,
+21-4,plantdoc/train/Tomato leaf late blight/tomato-late-blight-leaf-61-3x32.jpg,21,tomato_late_blight,ok,,,
+21-5,plantdoc/train/Tomato leaf late blight/Late-Blight-A.jpg,21,tomato_late_blight,ok,,,
+21-6,plantdoc/train/Tomato leaf late blight/late_blight_2013_longisland1x1200.jpg,21,tomato_late_blight,ok,,,
+21-7,plantdoc/train/Tomato leaf late blight/late_blight_drought_leavescuux1200.jpg,21,tomato_late_blight,ok,,,
+21-8,plantdoc/train/Tomato leaf late blight/LateBlt09_05.jpg,21,tomato_late_blight,ok,,,
+21-9,plantdoc/train/Tomato leaf late blight/late_blight_tomato_leaf_sporex1200.jpg,21,tomato_late_blight,ok,,,
+22-0,plantdoc/train/Tomato mold leaf/leaf_mold_tomato6x1200.jpg,22,tomato_leaf_mold,ok,,,
+22-1,plantdoc/train/Tomato mold leaf/tdisease6.jpg,22,tomato_leaf_mold,ok,,,
+22-2,plantdoc/train/Tomato mold leaf/Tomato%20greenhouse%20leaf%20edema%20and%20distortion2F.JPG.jpg,22,tomato_leaf_mold,wrong,"file name says edema, not leaf mold",wrong,Mohammad
+22-3,plantdoc/train/Tomato mold leaf/leaf%2Binf%2B800%2B1.jpg,22,tomato_leaf_mold,unsure,could be gray mold or late blight,unsure,Mohammad
+22-4,plantdoc/train/Tomato mold leaf/Ormvn.jpg,22,tomato_leaf_mold,unsure,almost no visible symptoms,unsure,Mohammad
+22-5,plantdoc/train/Tomato mold leaf/23600077_1572609202782510_2145699867_o.jpg,22,tomato_leaf_mold,unsure,pale patches only,unsure,Mohammad
+22-6,plantdoc/train/Tomato mold leaf/2195890.jpg,22,tomato_leaf_mold,unsure,"white specks, could be insects",unsure,Mohammad
+22-7,plantdoc/train/Tomato mold leaf/top-leaf-mold-Fulva-fulvea-WN.jpg,22,tomato_leaf_mold,ok,,ok,Mohammad
+22-8,plantdoc/train/Tomato mold leaf/tdisease12.jpg,22,tomato_leaf_mold,unsure,"dried leaves, could be late blight",unsure,Mohammad
+22-9,plantdoc/train/Tomato mold leaf/Botrytis-Tomato-Seedlings-2-copy-50QUALITY-17wck0d.jpg,22,tomato_leaf_mold,wrong,file name says Botrytis (gray mold),wrong,Mohammad
+23-0,plantdoc/train/Tomato Septoria leaf spot/septoria-leaf-spot-in-tomatoes.jpg,23,tomato_septoria_leaf_spot,ok,,,
+23-1,plantdoc/train/Tomato Septoria leaf spot/1c421500ddd390c90596ad2cf12d5429.jpg,23,tomato_septoria_leaf_spot,ok,,,
+23-2,plantdoc/train/Tomato Septoria leaf spot/IMG_0312_original.jpg,23,tomato_septoria_leaf_spot,ok,,,
+23-3,plantdoc/train/Tomato Septoria leaf spot/bnX8Q.jpg,23,tomato_septoria_leaf_spot,ok,,ok,Mohammad
+23-4,plantdoc/train/Tomato Septoria leaf spot/TomatoDisease_IMG_2744_2016Jul01_original.JPG?1472858324.jpg,23,tomato_septoria_leaf_spot,ok,,,
+23-5,plantdoc/train/Tomato Septoria leaf spot/septoria-leaf-spot-tomatoes1x2400-17g2jzo.jpg,23,tomato_septoria_leaf_spot,ok,,,
+23-6,plantdoc/test/Tomato Septoria leaf spot/0.jpg,23,tomato_septoria_leaf_spot,ok,,,
+23-7,plantdoc/train/Tomato Septoria leaf spot/septoria3.jpg,23,tomato_septoria_leaf_spot,ok,,,
+23-8,plantdoc/train/Tomato Septoria leaf spot/SeptoriaLeaf_T3.jpg,23,tomato_septoria_leaf_spot,ok,,,
+23-9,plantdoc/train/Tomato Septoria leaf spot/6242739939180544.jpeg.jpg,23,tomato_septoria_leaf_spot,ok,,,
+24-0,plantdoc/train/Tomato leaf mosaic virus/image024.jpg,24,tomato_mosaic_virus,unsure,no clear mosaic pattern,unsure,Mohammad
+24-1,plantdoc/train/Tomato leaf mosaic virus/5Tomato+Mosaic+Virus.jpg,24,tomato_mosaic_virus,ok,,ok,Mohammad
+24-2,plantdoc/train/Tomato leaf mosaic virus/mosaic_virus_tomato.jpg,24,tomato_mosaic_virus,unsure,"dried leaves, no clear mosaic pattern",ok,Mohammad
+24-3,plantdoc/test/Tomato leaf mosaic virus/9511.img.jpg,24,tomato_mosaic_virus,ok,,,
+24-4,plantdoc/train/Tomato leaf mosaic virus/stock-photo-tomato-mosaic-virus-disease-on-tomato-559799668.jpg,24,tomato_mosaic_virus,ok,,,
+24-5,plantdoc/test/Tomato leaf mosaic virus/tomato_virus_04_zoom.jpg,24,tomato_mosaic_virus,ok,,,
+24-6,plantdoc/train/Tomato leaf mosaic virus/dummen-tmv.jpg,24,tomato_mosaic_virus,wrong,"ornamental plant, not tomato",wrong,Mohammad
+24-7,plantdoc/train/Tomato leaf mosaic virus/tomato-leaves-260nw-670831669.jpg,24,tomato_mosaic_virus,unsure,no clear mosaic pattern,unsure,Mohammad
+24-8,plantdoc/test/Tomato leaf mosaic virus/page_2.jpg,24,tomato_mosaic_virus,unsure,slide with tomato and cucumber photos,ok,Mohammad
+24-9,plantdoc/train/Tomato leaf mosaic virus/fig2-2k11-1-12.jpg,24,tomato_mosaic_virus,wrong,"cucumber-type leaf, not tomato",wrong,Mohammad
+25-0,plantdoc/train/Tomato leaf yellow virus/072.jpg,25,tomato_yellow_leaf_curl_virus,unsure,"old yellow leaves, no curling",unsure,Mohammad
+25-1,plantdoc/train/Tomato leaf yellow virus/tomato_yellow_leaf_curl_virus.jpg,25,tomato_yellow_leaf_curl_virus,ok,,,
+25-2,plantdoc/test/Tomato leaf yellow virus/tylcv-seminar-1-638.jpg,25,tomato_yellow_leaf_curl_virus,ok,,ok,Mohammad
+25-3,plantdoc/test/Tomato leaf yellow virus/8226402877_9abf151b5b_b.jpg,25,tomato_yellow_leaf_curl_virus,ok,,,
+25-4,plantdoc/train/Tomato leaf yellow virus/leaf%20curl_3.jpg,25,tomato_yellow_leaf_curl_virus,ok,,,
+25-5,plantdoc/train/Tomato leaf yellow virus/role-of-whitefly-in-plant-virus-transmission-by-pmanikandan-13-638.jpg,25,tomato_yellow_leaf_curl_virus,ok,,,
+25-6,plantdoc/train/Tomato leaf yellow virus/36ca1410e232eec4a8003fe411246820.jpg,25,tomato_yellow_leaf_curl_virus,ok,,,
+25-7,plantdoc/train/Tomato leaf yellow virus/tomato-yellow-leaf-curl-virus-tylvcv-symptoms-on-a-tomato-plant-under-BMYHXY.jpg,25,tomato_yellow_leaf_curl_virus,ok,,,
+25-8,plantdoc/train/Tomato leaf yellow virus/leaves-on-tomato-plant-turning-yellow-what-does-it-mean-when-your-plant-leaves-turn-yellow-tomato-leaf-problems-a-guide-to-leaves-tomato-plant-turning-yellow.jpg,25,tomato_yellow_leaf_curl_virus,unsure,yellowing could be a nutrient problem,unsure,Mohammad
+25-9,plantdoc/train/Tomato leaf yellow virus/tomato_leaf_roll.JPG.jpg,25,tomato_yellow_leaf_curl_virus,ok,,,
+26-0,plantdoc/train/Tomato leaf/PxWBE.jpg,26,tomato_healthy,ok,,,
+26-1,plantdoc/train/Tomato leaf/20140818-tomato-sauce-vicky-wasik-1.jpg,26,tomato_healthy,ok,,,
+26-2,plantdoc/train/Tomato leaf/IMG_3011.jpg,26,tomato_healthy,ok,,,
+26-3,plantdoc/train/Tomato leaf/russian-2-319-dt-2010-leaves-high-tunnel-9-29-2014-c.jpg,26,tomato_healthy,ok,,ok,Mohammad
+26-4,plantdoc/train/Tomato leaf/2013-08-20-04.jpg,26,tomato_healthy,ok,,,
+26-5,plantdoc/train/Tomato leaf/tomato-leaf-20728368.jpg,26,tomato_healthy,ok,,,
+26-6,plantdoc/train/Tomato leaf/1686.jpg,26,tomato_healthy,wrong,"caption on the photo says tomato yellow leaf curl virus, not healthy",wrong,Mohammad
+26-7,plantdoc/train/Tomato leaf/tomato-leaf.jpg,26,tomato_healthy,ok,,,
+26-8,plantdoc/train/Tomato leaf/p1011399.jpg,26,tomato_healthy,unsure,one leaf with pale spots,unsure,Mohammad
+26-9,plantdoc/train/Tomato leaf/flies.jpg,26,tomato_healthy,wrong,"squash-type leaf, not tomato",wrong,Mohammad

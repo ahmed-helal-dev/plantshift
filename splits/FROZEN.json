@@ -1,0 +1,16 @@
+{
+  "test_set_files.txt": {
+    "csv": "pd_test.csv",
+    "n_images": 2475,
+    "list_sha256": "6fb2ede5065a62cfd8c1dca1a7ae86fcb10a785e5f053f3a3d8580743c23c3e2",
+    "content_sha256": "8360e57937caacfba9905a8f9640acf3888e023d8115eb46dfd90e53ec461823",
+    "frozen_on": "2026-12-07"
+  },
+  "labtest_set_files.txt": {
+    "csv": "pv_labtest.csv",
+    "n_images": 7312,
+    "list_sha256": "436e053920dcd5b8c0dce72c649cf6842a468bb48241ce1219d3328d3ce990b2",
+    "content_sha256": "b15666368a035aa9dff9982db49c4b92ee298070854b24470879e1a3d6f0add6",
+    "frozen_on": "2026-12-07"
+  }
+}

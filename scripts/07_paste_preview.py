@@ -1,4 +1,4 @@
-"""Lab 10 - Look at background replacement before training with it (owner: AH).
+"""Look at background replacement before training with it.
   python scripts/07_paste_preview.py --n 12
 Writes outputs/figures/paste_examples.jpg: original | mask | pasted, for n training leaves.
 Check that the mask follows the leaf and that the pasted leaf is not cut off.

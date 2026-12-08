@@ -1,0 +1,1 @@
+Abdullah class map: map-00=o map-01=o map-02=o map-03=u map-04=o map-05=o map-06=o map-07=o map-08=u map-09=u map-10=o map-11=o map-12=o map-13=o map-14=o map-15=o map-16=o map-17=o map-18=o map-19=o map-20=o map-21=o map-22=o map-23=o map-24=o map-25=u map-26=o

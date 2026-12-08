@@ -1,5 +1,5 @@
-"""Lab 3 - Check that the frozen test sets are unchanged. Run it before every final
-evaluation and before submitting (owner: AH).
+"""Check that the frozen test sets are unchanged. Run it before every final
+evaluation and before submitting.
   python scripts/05_verify_freeze.py              # file lists and their SHA-256
   python scripts/05_verify_freeze.py --content    # also re-hash every image file
 """

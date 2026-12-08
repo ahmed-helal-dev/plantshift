@@ -1,4 +1,4 @@
-"""Lab 13 - Grad-CAM diagnosis, the beyond-lecture technique (owner: MA).
+"""Grad-CAM diagnosis, the beyond-lecture technique.
 
 sample    : for each model, picks --n-err test errors and --n-ok correct predictions
             (fixed seed) and saves "image | heat map" pairs under anonymous ids, plus a
@@ -25,8 +25,8 @@ import numpy as np
 import torch
 from PIL import Image, ImageDraw
 
-from src.common import (ARTIFACTS, OUTPUTS, SPLIT_FILES, class_names, data_root, load_preds,
-                        pick, read_csv, write_csv, write_table)
+from src.common import (ARTIFACTS, OUTPUTS, SPLIT_FILES, class_names, data_root, get_device,
+                        load_preds, pick, read_csv, write_csv, write_table)
 from src.data import eval_transform, leaf_mask, load_rgb, paste_on_texture, texture_files
 from src.gradcam import GradCAM, last_conv_layer, overlay
 from src.metrics import bootstrap
@@ -166,7 +166,7 @@ def main():
     ap.add_argument("--data-root")
     ap.add_argument("--dtd-root")
     args = ap.parse_args()
-    device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    device = get_device()
     root = data_root(args.data_root)
     if args.mode == "sample":
         sample(args, root, device)

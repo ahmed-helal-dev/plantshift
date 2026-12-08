@@ -1,5 +1,6 @@
-"""Lab 6a - Trivial baseline: always predict the most frequent training class (owner: AA).
-  python scripts/10_baseline_majority.py --splits pv_val pv_labtest pd_test
+"""Trivial baseline: always predict the most frequent training class.
+  python scripts/10_baseline_majority.py                                   # validation only
+  python scripts/10_baseline_majority.py --splits pv_val pv_labtest pd_test   # final tables
 """
 import argparse
 import sys
@@ -10,14 +11,16 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import numpy as np
 
 from src.common import SPLIT_FILES, class_names, crop_index, read_csv, save_preds
+from src.hashing import check_before_test
 from src.metrics import summarize
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--splits", nargs="+", default=["pv_val", "pv_labtest", "pd_test"])
+    ap.add_argument("--splits", nargs="+", default=["pv_val"])
     args = ap.parse_args()
+    check_before_test(args.splits)
     names, k = class_names(), len(class_names())
     train_labels = [int(r["label"]) for r in read_csv(SPLIT_FILES["pv_train"])]
     majority = int(np.bincount(train_labels, minlength=k).argmax())

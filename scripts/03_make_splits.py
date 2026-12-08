@@ -1,10 +1,11 @@
-"""Lab 3 - Leaf-grouped PlantVillage splits and the frozen test sets (owner: AH).
+"""Leaf-grouped PlantVillage splits and the frozen test sets.
 
 PlantVillage has several photos of the same physical leaf, so a random split would put
 copies of one leaf in training AND test. We therefore split GROUPS of images:
   * images that leaf-map.json assigns to the same leaf form one group;
-  * images whose pHash distance is <= --thresh are merged into the same group
-    (this also covers the images the leaf map does not list).
+  * an image the leaf map does not list joins every image within pHash distance
+    --thresh. Two listed images are never merged by pHash: different soybean leaves have
+    such similar outlines that this chained 3,415 of 5,090 images into one group.
 Groups go to train / val / lab-test (about 70/10/20 of each class) with a fixed seed.
 PlantDoc (after 02_dedup.py) is the field test set. Both test sets are then FROZEN:
 sorted file list + SHA-256 in splits/, recorded in splits/FROZEN.json.
@@ -66,7 +67,7 @@ def main():
     coverage, unmatched = Counter(), []
     for label in sorted(by_class):
         rows = sorted(by_class[label], key=lambda r: r["path"])
-        uf, first_of_leaf = UnionFind(len(rows)), {}
+        uf, first_of_leaf, known = UnionFind(len(rows)), {}, [False] * len(rows)
         for i, r in enumerate(rows):
             p = Path(r["path"])
             tag = p.stem.split("___", 1)[-1].strip().lower()
@@ -75,12 +76,13 @@ def main():
                 unmatched.append(p.name)
                 continue
             coverage[label] += 1
+            known[i] = True
             if leaf in first_of_leaf:
                 uf.union(i, first_of_leaf[leaf])
             else:
                 first_of_leaf[leaf] = i
         hashes = to_uint64([phash[r["path"]] for r in rows])
-        link_near_duplicates(uf, hashes, list(range(len(rows))), args.thresh)
+        link_near_duplicates(uf, hashes, list(range(len(rows))), args.thresh, known)
         groups = sorted(uf.groups(), key=lambda g: rows[min(g)]["path"])
         rng.shuffle(groups)
         seen, n = 0, len(rows)
@@ -102,7 +104,10 @@ def main():
     for fname, csv_name, rows in [("test_set_files.txt", "pd_test.csv", pd_test),
                                   ("labtest_set_files.txt", "pv_labtest.csv", out["labtest"])]:
         paths = sorted(r["path"] for r in rows)
-        (SPLITS / fname).write_text("\n".join(paths) + "\n", encoding="utf-8", newline="\n")
+        # No newline at the end: "shasum -a 256 splits/<file>" must print the same hash.
+        (SPLITS / fname).write_text("\n".join(paths), encoding="utf-8", newline="\n")
+        (SPLITS / fname).with_suffix(".sha256").write_text(
+            f"{list_sha256(paths)}  {fname}\n", encoding="utf-8", newline="\n")
         frozen[fname] = {"csv": csv_name, "n_images": len(paths),
                          "list_sha256": list_sha256(paths),
                          "content_sha256": content_sha256(paths, root),

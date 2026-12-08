@@ -1,0 +1,29 @@
+class,lab_photos,black_background,mask_over_95_percent
+Apple: scab,630,0.0,0.0
+Apple: cedar apple rust,275,0.0,0.0
+Apple: healthy,1645,0.0,0.0
+Bell pepper: bacterial spot,997,0.0,0.0
+Bell pepper: healthy,1478,0.0,0.0013531799729364006
+Blueberry: healthy,1502,0.0013315579227696406,0.0
+Cherry: healthy,854,0.0,0.00117096018735363
+Corn: gray leaf spot,513,0.0,0.031189083820662766
+Corn: northern leaf blight,985,0.0010152284263959391,0.08121827411167512
+Corn: common rust,1192,0.9739932885906041,0.0008389261744966443
+Grape: black rot,1180,0.0,0.0
+Grape: healthy,423,0.0,0.0
+Peach: healthy,360,0.0,0.0
+Potato: early blight,1000,0.0,0.0
+Potato: late blight,1000,0.0,0.0
+Raspberry: healthy,371,0.0,0.0
+Soybean: healthy,5090,0.0,0.0
+Squash: powdery mildew,1835,0.0,0.046866485013623976
+Strawberry: healthy,456,0.0,0.0
+Tomato: bacterial spot,2127,0.0,0.0009402914903620122
+Tomato: early blight,1000,0.0,0.0
+Tomato: late blight,1909,0.0785751702462022,0.004714510214772132
+Tomato: leaf mold,952,0.0,0.0
+Tomato: Septoria leaf spot,1771,0.0,0.0
+Tomato: mosaic virus,373,0.0,0.0
+Tomato: yellow leaf curl virus,5357,0.0,0.0005600149337315662
+Tomato: healthy,1591,0.0,0.0
+All,36866,0.03564259751532577,0.005425052894265719

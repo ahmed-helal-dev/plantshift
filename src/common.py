@@ -110,6 +110,14 @@ def seed_everything(seed: int) -> None:
     torch.cuda.manual_seed_all(seed)
 
 
+def get_device():
+    """NVIDIA GPU (Colab) if there is one, else the Apple GPU, else the CPU."""
+    import torch
+    if torch.cuda.is_available():
+        return torch.device("cuda")
+    return torch.device("mps" if torch.backends.mps.is_available() else "cpu")
+
+
 def pick(indices, n: int, seed: int) -> list[int]:
     """Choose n of the given indices with a fixed seed: the same choice every time.
     Grad-CAM and the failure analysis both call this, so they look at the same errors."""

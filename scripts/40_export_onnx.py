@@ -1,4 +1,4 @@
-"""Lab 15a - Export the final PyTorch model to ONNX (FP32) and check it matches (owner: AA).
+"""Export the final PyTorch model to ONNX (FP32) and check it matches.
   python scripts/40_export_onnx.py --run r50_strong_bg_s0
 Writes artifacts/onnx/<run>_fp32.onnx and artifacts/onnx/<run>_meta.json
 """

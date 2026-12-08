@@ -1,9 +1,10 @@
-"""Lab 12 - Results tables: mean +/- std over seeds, bootstrap CIs, paired bootstrap tests
-(owner: AA). An experiment is 'Label=glob'; every run name matching the glob is one seed.
+"""Results tables: mean +/- std over seeds, bootstrap CIs, paired bootstrap tests.
+An experiment is 'Label=glob'; every run name matching the glob is one seed.
 
   python scripts/22_aggregate.py                          # default experiments, pd_test
   python scripts/22_aggregate.py --final "r50_strong_s[0-9]" --tag _A1   # paired vs strong
-Writes outputs/tables/{main,paired,perclass}_<split><tag>.{csv,md} and two figures.
+Writes outputs/tables/{main,paired,perclass,perclass_all}_<split><tag>.{csv,md} and two figures
+(perclass = the final model with intervals, perclass_all = F1 and recall of every model).
 --exp replaces the default list; --final must be the glob of one of the experiments.
 """
 import argparse
@@ -80,6 +81,14 @@ def main():
     if not tables:
         sys.exit("No predictions found. Run 21_evaluate.py first.")
     write_table(OUTPUTS / "tables" / f"main_{out}", tables)
+    every = [{"class": pretty_name(r)} for r in cm_rows]
+    for label, pattern in exps:
+        if pattern in preds_of:
+            y, preds = preds_of[pattern]
+            scores = np.mean([per_class(y, p, k)[1:3] for p in preds], axis=0)   # recall, F1
+            for c, row in enumerate(every):
+                row[f"{label}: F1"], row[f"{label}: recall"] = map(float, scores[::-1, c])
+    write_table(OUTPUTS / "tables" / f"perclass_all_{out}", every)
 
     if args.final not in preds_of:
         sys.exit(f"Final model {args.final} has no predictions on {args.split}.")

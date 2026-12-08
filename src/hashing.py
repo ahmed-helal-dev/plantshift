@@ -57,12 +57,17 @@ class UnionFind:
         return list(out.values())
 
 
-def link_near_duplicates(uf: UnionFind, hashes: np.ndarray, members: list[int], thresh: int):
-    """Union every pair of members whose hashes differ in <= thresh bits."""
+def link_near_duplicates(uf: UnionFind, hashes: np.ndarray, members: list[int], thresh: int,
+                         known=None):
+    """Union every pair of members whose hashes differ in <= thresh bits.
+    known[i] = True: the leaf of image i is in the leaf map. Two known images are never
+    linked by hash, because the leaf map already says whether they show the same leaf."""
     for a in range(len(members)):
         close = np.nonzero(hamming(hashes[a], hashes[a + 1:]) <= thresh)[0]
         for b in close:
-            uf.union(members[a], members[a + 1 + int(b)])
+            j = a + 1 + int(b)
+            if known is None or not (known[a] and known[j]):
+                uf.union(members[a], members[j])
 
 
 def list_sha256(paths) -> str:
@@ -82,8 +87,9 @@ def verify_frozen(root=None) -> dict:
     """Recompute every frozen hash and stop with an error if anything changed."""
     frozen = json.loads(FROZEN_JSON.read_text(encoding="utf-8"))
     for fname, info in frozen.items():
-        listed = (SPLITS / fname).read_text(encoding="utf-8").splitlines()
-        if list_sha256(listed) != info["list_sha256"]:
+        raw = (SPLITS / fname).read_bytes()
+        listed = raw.decode("utf-8").split("\n")
+        if hashlib.sha256(raw).hexdigest() != info["list_sha256"]:
             raise SystemExit(f"FROZEN TEST SET CHANGED: {fname} no longer matches its hash")
         in_csv = sorted(r["path"] for r in read_csv(SPLITS / info["csv"]))
         if in_csv != sorted(listed):
@@ -91,3 +97,10 @@ def verify_frozen(root=None) -> dict:
         if root is not None and content_sha256(listed, root) != info["content_sha256"]:
             raise SystemExit(f"FROZEN TEST SET CHANGED: an image file in {fname} was modified")
     return frozen
+
+
+def check_before_test(splits) -> None:
+    """Call before scoring: a test split may only be used if it is still the frozen one."""
+    if any(s in ("pd_test", "pd_rest", "pv_labtest") for s in splits):
+        verify_frozen()
+        print("Test split: report this number, do NOT change anything because of it.")

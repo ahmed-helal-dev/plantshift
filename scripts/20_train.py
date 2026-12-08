@@ -1,4 +1,4 @@
-"""Labs 7, 10, 11, 16 - Fine-tune a timm classifier on PlantVillage lab images only.
+"""Fine-tune a timm classifier on PlantVillage lab images only.
 
   python scripts/20_train.py --variant plain     --seed 0   # plain model (A1 off)
   python scripts/20_train.py --variant strong    --seed 0   # A1 on, A2 off
@@ -13,6 +13,7 @@ disconnect. Output: <out-root>/<name>/{config.json, log.csv, last.pt, model.pt}
 import argparse
 import json
 import math
+import shutil
 import sys
 import time
 from pathlib import Path
@@ -24,8 +25,8 @@ import torch
 import torch.nn as nn
 from torch.utils.data import DataLoader
 
-from src.common import (ARTIFACTS, SPLIT_FILES, append_csv, class_names, data_root, read_csv,
-                        seed_everything)
+from src.common import (ARTIFACTS, OUTPUTS, SPLIT_FILES, append_csv, class_names, data_root, get_device,
+                        read_csv, seed_everything)
 from src.data import (LeafDataset, balanced_sampler, eval_transform, split_dataset,
                       texture_files, train_transform)
 from src.engine import predict
@@ -64,7 +65,7 @@ def main():
     a = get_args()
     seed_everything(a.seed)
     torch.backends.cudnn.benchmark = True                 # fastest convolution algorithms
-    dev = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    dev = get_device()
     use_amp = dev.type == "cuda"                          # mixed precision on the GPU only
     root, names = data_root(a.data_root), class_names()
     k = len(names)
@@ -100,7 +101,8 @@ def main():
         model = init_model
     else:
         model = build_model(a.arch, k, bool(a.pretrained), a.linear_probe).to(dev)
-    model = model.to(memory_format=torch.channels_last)
+    layout = torch.channels_last if use_amp else torch.contiguous_format   # faster on CUDA
+    model = model.to(memory_format=layout)
     params = [p for p in model.parameters() if p.requires_grad]
     opt = torch.optim.AdamW(params, lr=a.lr, weight_decay=a.wd)
     steps = a.epochs * len(train_dl)
@@ -130,7 +132,7 @@ def main():
             model.eval()                                  # frozen BatchNorm statistics
         t0, loss_sum, correct, seen = time.time(), 0.0, 0, 0
         for x, y, _ in train_dl:
-            x = x.to(dev, non_blocking=True).to(memory_format=torch.channels_last)
+            x = x.to(dev, non_blocking=True).to(memory_format=layout)
             y = y.to(dev, non_blocking=True)
             with torch.autocast(device_type="cuda", dtype=torch.float16, enabled=use_amp):
                 logits = model(x)
@@ -158,6 +160,9 @@ def main():
     save_model(out / "model.pt", model, {"arch": a.arch, "class_names": names,
                                          "img_size": a.img_size, "run": name, "args": vars(a)})
     print("Saved", out / "model.pt")
+    logs = OUTPUTS / "logs"                                # small copy that is committed
+    logs.mkdir(parents=True, exist_ok=True)
+    shutil.copy(out / "log.csv", logs / f"{name}.csv")
 
 
 if __name__ == "__main__":

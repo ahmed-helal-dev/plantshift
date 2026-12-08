@@ -1,4 +1,4 @@
-"""Lab 15c - FP32 vs INT8 on CPU: file size, latency at batch size 1, macro-F1 (owner: AA).
+"""FP32 vs INT8 on CPU: file size, latency at batch size 1, macro-F1.
   python scripts/42_benchmark.py --run r50_strong_bg_s0 --splits pv_val pd_test
 Predictions are saved as <run>_onnx_fp32__<split>.npz and <run>_onnx_int8__<split>.npz,
 the table as outputs/tables/edge.{csv,md}. Run it on the laptop CPU you report.
@@ -19,6 +19,7 @@ from torch.utils.data import DataLoader
 
 from src.common import ARTIFACTS, OUTPUTS, class_names, data_root, save_preds, write_table
 from src.data import eval_transform, split_dataset
+from src.hashing import check_before_test
 from src.metrics import bootstrap, macro_f1
 
 
@@ -50,6 +51,7 @@ def main():
     ap.add_argument("--threads", type=int, default=0)
     ap.add_argument("--data-root")
     args = ap.parse_args()
+    check_before_test(args.splits)
     onnx_dir, k = ARTIFACTS / "onnx", len(class_names())
     meta = json.loads((onnx_dir / f"{args.run}_meta.json").read_text())
     size, root = meta["img_size"], data_root(args.data_root)

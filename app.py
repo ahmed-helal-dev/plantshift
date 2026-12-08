@@ -1,4 +1,4 @@
-"""Lab 17 - Gradio demo: INT8 ONNX model on CPU + Grad-CAM from the FP32 model (owner: MA).
+"""Gradio demo: INT8 ONNX model on CPU + Grad-CAM from the FP32 model.
 
   python app.py --run r50_strong_bg_s0            # local: open http://127.0.0.1:7860
   python app.py --run r50_strong_bg_s0 --share    # Colab: prints a public gradio.live link

@@ -1,4 +1,4 @@
-"""Lab 14 - Failure analysis of the final model (owner: MA).
+"""Failure analysis of the final model.
 
 sample : picks --n test errors with a fixed seed (the same errors 30_gradcam.py shows)
          and writes outputs/failures/failure_sheet.csv plus contact sheets. Fill in the

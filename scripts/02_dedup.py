@@ -1,4 +1,4 @@
-"""Lab 2 - Perceptual-hash duplicate check (owner: MA).
+"""Perceptual-hash duplicate check.
 
 1. Computes a 64-bit perceptual hash (pHash) of every PlantVillage and PlantDoc image.
 2. Inside PlantDoc, near-duplicates (Hamming distance <= --thresh) are reduced to one
@@ -80,8 +80,9 @@ def main():
             clean.append(r)
 
     write_csv(ARTIFACTS / "dedup" / "pd_clean.csv", clean, ["path", "label", "orig_split"])
-    write_csv(ARTIFACTS / "dedup" / "pd_removed.csv", removed,
-              ["path", "label", "orig_split", "reason", "matched", "distance"])
+    for folder in (ARTIFACTS / "dedup", OUTPUTS / "tables"):       # the second copy is committed
+        write_csv(folder / "pd_removed.csv", removed,
+                  ["path", "label", "orig_split", "reason", "matched", "distance"])
     names = class_names()
     before, after = Counter(r["label"] for r in pd), Counter(r["label"] for r in clean)
     summary = [{"class": n, "before": before[str(i)], "removed": before[str(i)] - after[str(i)],
