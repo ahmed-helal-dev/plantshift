@@ -128,4 +128,4 @@ file lists, not the datasets. The figures in `outputs/` show a few example image
 
 ## AI use
 
-Claude (Anthropic) was used to help with this milestone. A detailed statement will be in the final report.
+Claude (Anthropic) was used to help with this milestone and with writing the code. A detailed statement will be in the final report.
