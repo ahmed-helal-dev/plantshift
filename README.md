@@ -37,7 +37,7 @@ textures. **No model has been scored on PlantDoc yet.**
 Python 3.12 or newer (we used 3.13.5). Works on Google Colab (NVIDIA GPU), on a Mac with Apple silicon, or on CPU.
 
 ```bash
-git clone https://github.com/sze45u/plantshift.git && cd plantshift
+git clone https://github.com/ahmed-helal-dev/plantshift.git && cd plantshift
 pip install -r requirements.txt
 export PLANT_DATA=/content/data        # where the datasets go (5.5 GB)
 bash scripts/00_download_data.sh       # PlantVillage, PlantDoc, DTD
