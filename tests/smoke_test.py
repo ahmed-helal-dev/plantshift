@@ -155,10 +155,13 @@ def main():
         fill("outputs/gradcam/marking_sheet.csv", col, ["lesion", "leaf", "background"])
     run("scripts/30_gradcam.py", "summarize")
     run("scripts/30_gradcam.py", "auto", "--models", *models, "--n", "20")
+    run("scripts/32_gradcam_figure.py", "--plain", "r18_plain_s0", "--final", "r18_strong_bg_s0", "--n", "20")
     run("scripts/31_failure_analysis.py", "sample", "--run", "r18_strong_bg_s0", "--n", "10")
     fill("outputs/failures/failure_sheet.csv", "category",
          ["multiple leaves / whole plant", "cluttered background", "label noise"])
     run("scripts/31_failure_analysis.py", "count", "--run", "r18_strong_bg_s0")
+    run("scripts/31_failure_analysis.py", "fix", "--run", "r18_strong_bg_s0")
+    run("scripts/33_failure_figure.py")
     run("scripts/20_train.py", "--variant", "strong", "--train-split", "fewshot_train",
         "--no-val", "--lr", "3e-5", "--init-from", "artifacts/runs/r18_strong_bg_s0/model.pt",
         "--name", "r18_fewshot_s0", *tiny[4:])
@@ -169,6 +172,7 @@ def main():
     run("scripts/41_quantize_int8.py", "--run", "r18_strong_bg_s0", "--n-calib", "32",
         "--per-channel")
     run("scripts/42_benchmark.py", "--run", "r18_strong_bg_s0", "--n-latency", "20")
+    run("scripts/43_demo_photos.py", "--run", "r18_strong_bg_s0")
     run("-c", "from PIL import Image; from app import Predictor; "
               "p = Predictor('r18_strong_bg_s0'); s, cam, info = p(Image.new('RGB', (300, 200), "
               "'green')); assert len(s) == 5 and cam.size[0] > 0; print(info)")

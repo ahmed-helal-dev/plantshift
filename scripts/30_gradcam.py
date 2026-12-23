@@ -112,7 +112,10 @@ def summarize(args):
     if both:
         m1 = [r["mark_1"].strip().lower() for r in both]
         m2 = [r["mark_2"].strip().lower() for r in both]
-        print(f"Agreement {np.mean([x == y for x, y in zip(m1, m2)]):.2f}, "
+        write_table(OUTPUTS / "tables" / "gradcam_agreement",
+                    [{"images": len(both), "same_mark": sum(x == y for x, y in zip(m1, m2)),
+                      "kappa": kappa(m1, m2)}])
+        print(f"Agreement {np.mean([x == y for x, y in zip(m1, m2)]):.3f}, "
               f"Cohen's kappa {kappa(m1, m2):.2f} on {len(both)} images")
     for t in table:
         print(t)

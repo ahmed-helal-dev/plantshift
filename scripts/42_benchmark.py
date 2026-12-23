@@ -80,9 +80,10 @@ def main():
             row[f"{split}_macro_f1"] = round(macro_f1(y, pred, k), 4)
             row[f"{split}_ci95"] = f"[{lo:.3f}, {hi:.3f}]"
         table.append(row)
-    for split in args.splits:                             # how often do the two agree?
-        agree = float((top1[("fp32", split)] == top1[(args.int8, split)]).mean())
-        table[-1][f"{split}_agree_with_fp32"] = round(agree, 4)
+    agree = [{"split": s, "same_class": float((top1[("fp32", s)] == top1[(args.int8, s)]).mean())}
+             for s in args.splits]                        # how often do the two give the same class?
+    write_table(OUTPUTS / "tables" / "int8_agreement", agree)
+    print("same class as FP32:", agree)
     write_table(OUTPUTS / "tables" / "edge", table)
     print(f"CPU: {platform.processor() or platform.machine()}, {os.cpu_count()} logical cores")
     for r in table:

@@ -4,9 +4,12 @@ sample : picks --n test errors with a fixed seed (the same errors 30_gradcam.py 
          and writes outputs/failures/failure_sheet.csv plus contact sheets. Fill in the
          'category' column (categories: see the manual) and a short note per error.
 count  : counts the categories, and adds automatic statistics over ALL errors:
-         wrong crop vs right crop / wrong condition, and the most confused class pairs.
+         wrong crop vs right crop / wrong condition, the most confused class pairs, the most
+         predicted classes, and how often the model is right above a confidence limit.
+fix    : compares the run with its test-time augmentation version ('21_evaluate.py --tta').
   python scripts/31_failure_analysis.py sample --run r50_strong_bg_s0
   python scripts/31_failure_analysis.py count  --run r50_strong_bg_s0
+  python scripts/31_failure_analysis.py fix    --run r50_strong_bg_s0
 """
 import argparse
 import sys
@@ -81,16 +84,46 @@ def count(args):
           f"({cross.sum() / max(1, wrong.sum()):.0%}); right crop, wrong condition: "
           f"{(wrong & ~cross).sum()}")
     pairs = Counter((names[t], names[p]) for t, p in zip(y[wrong], pred[wrong]))
+    rank = (pr["probs"] > pr["probs"][np.arange(len(y)), y][:, None]).sum(1)     # 0 = right answer first
+    write_table(OUTPUTS / "tables" / "failure_summary",
+                [{"group": g, "errors": int(m.sum()), "right_answer_2nd_or_3rd": int((rank[m] <= 2).sum())}
+                 for g, m in (("all errors", wrong), ("wrong crop", cross),
+                              ("right crop, wrong condition", wrong & ~cross))])
+    top = Counter(pred.tolist()).most_common(5)
+    write_table(OUTPUTS / "tables" / "most_predicted",
+                [{"class": names[c], "predicted": n, "labelled": int((y == c).sum())} for c, n in top])
+    conf, right = pr["probs"].max(1), ~wrong
+    write_table(OUTPUTS / "tables" / "confidence",
+                [{"confidence_at_least": t, "share_of_photos": float((conf >= t).mean()),
+                  "share_right": float(right[conf >= t].mean())} for t in (0.0, 0.5, 0.7, 0.9)])
     write_table(OUTPUTS / "tables" / "confused_pairs",
                 [{"true": t, "predicted": p, "count": n} for (t, p), n in pairs.most_common(10)])
     for t in table:
         print(t)
 
 
+def fix(args):
+    """What did the attempted fix change? One row per group of photos."""
+    crop_of = crop_index()
+    a, b = load_preds(args.run, args.split), load_preds(args.run + "_tta", args.split)
+    assert (a["paths"] == b["paths"]).all()
+    y, before, after = a["y"], a["probs"].argmax(1), b["probs"].argmax(1)
+    wrong, same = before != y, crop_of[before] == crop_of[y]
+    groups = [("all photos", np.ones(len(y), bool)), ("wrong crop", wrong & ~same),
+              ("right crop, wrong condition", wrong & same)]
+    where = {str(p): i for i, p in enumerate(a["paths"])}
+    for c, n in Counter(r["category"] for r in read_csv(FA / "failure_sheet.csv")).most_common():
+        ids = [where[r["path"]] for r in read_csv(FA / "failure_sheet.csv") if r["category"] == c]
+        groups.append((f"sample: {c}", np.isin(np.arange(len(y)), ids)))
+    write_table(OUTPUTS / "tables" / "fix_tta",
+                [{"group": g, "photos": int(m.sum()), "repaired": int((m & wrong & (after == y)).sum()),
+                  "broken": int((m & ~wrong & (after != y)).sum())} for g, m in groups])
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("mode", choices=["sample", "count"])
+    ap.add_argument("mode", choices=["sample", "count", "fix"])
     ap.add_argument("--run", default="r50_strong_bg_s0")
     ap.add_argument("--split", default="pd_test")
     ap.add_argument("--n", type=int, default=50)
@@ -98,7 +131,10 @@ def main():
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--data-root")
     args = ap.parse_args()
-    sample(args, data_root(args.data_root)) if args.mode == "sample" else count(args)
+    if args.mode == "sample":
+        sample(args, data_root(args.data_root))
+    else:
+        {"count": count, "fix": fix}[args.mode](args)
 
 
 if __name__ == "__main__":

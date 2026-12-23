@@ -52,7 +52,8 @@ def main():
     for s in ("top", "right", "left"):
         ax.spines[s].set_visible(False)
     ax.set_xlabel("F1 on validation photos with pasted backgrounds" if args.split == "pv_val_paste"
-                  else f"F1 on {args.split}", fontsize=7.5)
+                  else "F1 on PlantDoc field photos" if args.split == "pd_test" else f"F1 on {args.split}",
+                  fontsize=7.5)
     ax.legend(loc="lower center", bbox_to_anchor=(0.4, 1.0), ncol=2, fontsize=7.5, frameon=False,
               handletextpad=0.2, columnspacing=1.5, borderpad=0.1)
     fig.tight_layout(pad=0.3)
