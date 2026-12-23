@@ -1,0 +1,8 @@
+category,count,share
+"similar disease, same crop",14,0.28
+non-leaf part or watermark,9,0.18
+wrong crop,8,0.16
+multiple leaves / whole plant,8,0.16
+label noise,5,0.1
+cluttered background,4,0.08
+lighting or blur,2,0.04
