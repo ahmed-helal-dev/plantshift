@@ -123,6 +123,8 @@ image contents. No model was scored on PlantDoc before the freeze.
   three corn classes, grape healthy, squash, tomato mosaic virus) and four are only partly in it (tomato
   late blight, yellow leaf curl virus, Septoria, healthy). Their lab and validation scores may be too
   high by an unknown amount. The PlantDoc test set is not affected.
+- Two of the 7,312 lab test files are exact copies of other lab test files (7,310 distinct images). They were
+  found on December 23, after the freeze, so they stay in. PlantDoc test has no exact copies.
 - pHash misses rotated or cropped copies, so a few may remain. CLIP may have seen some PlantDoc web
   photos during its pretraining.
 
@@ -138,4 +140,5 @@ small differences between models on this test set should not be trusted.
 
 ## Access and versioning
 `bash scripts/00_download_data.sh` downloads everything (5.5 GB), and the split files are in `splits/`.
+On Windows, 83 PlantDoc test names contain `?` and need the renaming described in `README.md`.
 This card describes version 1.0, frozen on December 7, 2026.
