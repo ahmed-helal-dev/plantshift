@@ -10,7 +10,7 @@ import imagehash
 import numpy as np
 from PIL import Image
 
-from src.common import SPLITS, read_csv
+from src.common import SPLITS, on_disk, read_csv
 
 FROZEN_JSON = SPLITS / "FROZEN.json"
 POP8 = np.array([bin(i).count("1") for i in range(256)], dtype=np.uint8)  # bits set per byte
@@ -79,7 +79,7 @@ def content_sha256(paths, root) -> str:
     """SHA-256 over the SHA-256 of every file's bytes: proves no image was changed."""
     h = hashlib.sha256()
     for p in sorted(paths):
-        h.update(hashlib.sha256((Path(root) / p).read_bytes()).hexdigest().encode())
+        h.update(hashlib.sha256(on_disk(Path(root) / p).read_bytes()).hexdigest().encode())
     return h.hexdigest()
 
 

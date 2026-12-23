@@ -1,9 +1,11 @@
-# Exact versions of the run that produced the milestone results
-# (7 Dec 2026, Python 3.13.5, macOS, Apple M4 GPU).
+# Exact versions of the final runs (23 Dec 2026, Python 3.12.10, Windows 11, RTX 3050 laptop GPU).
+# The milestone runs used the same versions (7 Dec 2026, Python 3.13.5, macOS, Apple M4).
+# NVIDIA GPU on Windows: install torch and torchvision first, see README.md.
 torch==2.15.0
 torchvision==0.29.2
 timm==1.0.31
 open_clip_torch==4.2.2
+tiktoken==0.14.0       # needed by open_clip_torch
 numpy==2.5.5
 pillow==13.0.0
 ImageHash==4.3.2
@@ -11,4 +13,4 @@ scipy==1.18.1
 matplotlib==3.11.2
 onnx==1.23.2
 onnxruntime==1.32.0
-gradio>=5.0        # demo only, not used for the milestone; pin before the final submission
+gradio==6.34.0         # demo only

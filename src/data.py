@@ -10,13 +10,13 @@ import torchvision.transforms as T
 from PIL import Image, ImageFilter
 from torch.utils.data import Dataset, WeightedRandomSampler
 
-from src.common import SPLIT_FILES, list_images, read_csv
+from src.common import SPLIT_FILES, list_images, on_disk, read_csv
 
 MEAN, STD = (0.485, 0.456, 0.406), (0.229, 0.224, 0.225)   # ImageNet statistics
 
 
 def load_rgb(path) -> Image.Image:
-    with Image.open(path) as im:
+    with Image.open(on_disk(path)) as im:
         return im.convert("RGB")
 
 

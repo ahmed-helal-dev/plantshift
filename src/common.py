@@ -97,6 +97,13 @@ def crop_index(cm: list[dict] | None = None) -> np.ndarray:
     return np.array([crops.index(r["crop"]) for r in cm])
 
 
+def on_disk(path) -> Path:
+    """Where an image is stored. 83 PlantDoc test names contain '?', which Windows does not
+    allow, so there the file is saved with the character U+F03F instead (as WSL and Cygwin
+    do). The split lists and their hashes never change."""
+    return Path(str(path).replace("?", "\uf03f")) if os.name == "nt" else Path(path)
+
+
 def list_images(folder) -> list[Path]:
     return sorted(p for p in Path(folder).rglob("*") if p.suffix.lower() in IMG_EXT)
 
